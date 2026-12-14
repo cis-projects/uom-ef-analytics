@@ -1,13 +1,13 @@
 {
  "WxcwAEIAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Eduardo Oliveira",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 922,
-      "since_2021": 696
+      "all": 971,
+      "since_2021": 744
      }
     },
     {
@@ -18,8 +18,8 @@
     },
     {
      "i10_index": {
-      "all": 22,
-      "since_2021": 18
+      "all": 24,
+      "since_2021": 20
      }
     }
    ],
@@ -78,7 +78,7 @@
     },
     {
      "year": 2022,
-     "citations": 51
+     "citations": 54
     },
     {
      "year": 2023,
@@ -90,11 +90,11 @@
     },
     {
      "year": 2025,
-     "citations": 156
+     "citations": 161
     },
     {
      "year": 2026,
-     "citations": 281
+     "citations": 317
     }
    ]
   },
@@ -105,7 +105,7 @@
     "authors": "N Wouters, J Downs, M Harrop, T Cox, E Oliveira, S Webber, F Vetere, ...",
     "publication": "DIS'16 location:Brisbane, Australia date:4-8 June 2016, 2016",
     "year": 2016,
-    "cites": 189
+    "cites": 190
    },
    {
     "title": "The importance and meaning of session behaviour in a MOOC",
@@ -113,7 +113,7 @@
     "authors": "PG de Barba, D Malekian, EA Oliveira, J Bailey, T Ryan, G Kennedy",
     "publication": "Computers & Education 146, 103772, 2020",
     "year": 2020,
-    "cites": 126
+    "cites": 128
    },
    {
     "title": "Enabling adaptive, personalised and context-aware interaction in a smart learning environment: Piloting the iCollab system",
@@ -121,7 +121,7 @@
     "authors": "E Oliveira, PG de Barba, L Corrin",
     "publication": "Australasian Journal of Educational Technology 37 (2), 1-23, 2021",
     "year": 2021,
-    "cites": 64
+    "cites": 65
    },
    {
     "title": "i-collaboration: Um modelo de colaboração inteligente personalizada para ambientes de EAD",
@@ -137,7 +137,15 @@
     "authors": "S López-Pernas, K Misiejuk, E Oliveira, M Saqr",
     "publication": "Proceedings of the 25th koli calling international conference on computing …, 2025",
     "year": 2025,
-    "cites": 33
+    "cites": 34
+   },
+   {
+    "title": "Delving into the psychology of machines: Exploring the structure of self-regulated learning via LLM-generated survey responses",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:dBIO0h50nwkC",
+    "authors": "LVDE Vogelsmeier, E Oliveira, K Misiejuk, S López-Pernas, M Saqr",
+    "publication": "Computers in Human Behavior, 108769, 2025",
+    "year": 2025,
+    "cites": 30
    },
    {
     "title": "AI, Explainable AI and Evaluative AI: Informed Data-Driven Decision-Making in Education",
@@ -148,20 +156,20 @@
     "cites": 29
    },
    {
-    "title": "Learning with style: Improving student code-style through better automated feedback",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:ClCfbGk0d_YC",
-    "authors": "L Saliba, E Shioji, E Oliveira, S Cohney, J Qi",
-    "publication": "Proceedings of the 55th ACM Technical Symposium on Computer Science …, 2024",
-    "year": 2024,
-    "cites": 24
-   },
-   {
     "title": "Development and validation of a learning analytics rubric for self-regulated learning",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:9c2xU6iGI7YC",
     "authors": "PG de Barba, EA Oliveira, N English",
     "publication": "Educational technology research and development 73 (5), 3223-3245, 2025",
     "year": 2025,
-    "cites": 21
+    "cites": 25
+   },
+   {
+    "title": "Learning with style: Improving student code-style through better automated feedback",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:ClCfbGk0d_YC",
+    "authors": "L Saliba, E Shioji, E Oliveira, S Cohney, J Qi",
+    "publication": "Proceedings of the 55th ACM Technical Symposium on Computer Science …, 2024",
+    "year": 2024,
+    "cites": 25
    },
    {
     "title": "AI-powered peer review process: An approach to enhance computer science students’ engagement with code review in industry-based subjects",
@@ -169,7 +177,7 @@
     "authors": "E Oliveira, S Rios, Z Jiang",
     "publication": "ASCILITE Publications, 184-194, 2023",
     "year": 2023,
-    "cites": 21
+    "cites": 23
    },
    {
     "title": "Exploring human-ai collaboration in educational contexts: Insights from writing analytics and authorship attribution",
@@ -185,7 +193,7 @@
     "authors": "E Oliveira, M Mohoni, S López-Pernas, M Saqr",
     "publication": "Educational Technology & Society 29 (2), 100-117, 2026",
     "year": 2026,
-    "cites": 19
+    "cites": 18
    },
    {
     "title": "LLMs for Explainable Artificial Intelligence: Automating Natural Language Explanations of Predictive Analytics Models",
@@ -193,15 +201,7 @@
     "authors": "S López-Pernas, Y Song, E Oliveira, M Saqr",
     "publication": "Advanced learning analytics methods: AI, precision and complexity, 2025",
     "year": 2025,
-    "cites": 17
-   },
-   {
-    "title": "Delving into the psychology of machines: Exploring the structure of self-regulated learning via LLM-generated survey responses",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:dBIO0h50nwkC",
-    "authors": "LVDE Vogelsmeier, E Oliveira, K Misiejuk, S López-Pernas, M Saqr",
-    "publication": "Computers in Human Behavior, 108769, 2025",
-    "year": 2025,
-    "cites": 16
+    "cites": 18
    },
    {
     "title": "Authorship Verification in software engineering education: Forget ChatGPT and focus on students' academic writing profiles",
@@ -209,7 +209,7 @@
     "authors": "S Rios, Y Zhang, E Oliveira",
     "publication": "ASCILITE Publications, 195-204, 2023",
     "year": 2023,
-    "cites": 16
+    "cites": 17
    },
    {
     "title": "Assuring quality learning in a gen AI-integrated future: The role of adaptive capabilities",
@@ -249,7 +249,7 @@
     "authors": "PG de Barba, EA Oliveira, X Hu",
     "publication": "Annual Conference of the Australasian Society for Computers in Learning in …, 2022",
     "year": 2022,
-    "cites": 11
+    "cites": 12
    },
    {
     "title": "Writing analytics across essay tasks with different cognitive load demands",
@@ -257,6 +257,14 @@
     "authors": "G Oliveira, E., Conijn, R., De Barba, P., Trezise, K., van Zaanen, M., & Kennedy",
     "publication": null,
     "year": 2020,
+    "cites": 12
+   },
+   {
+    "title": "Investigating validity and generalisability in trace-based measurement of self-regulated learning: A multidisciplinary study",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:8d8msizDQcsC",
+    "authors": "Y Song, E Oliveira, P De Barba, M Kirley, P Thompson",
+    "publication": "Proceedings of the 15th International Learning Analytics and Knowledge …, 2025",
+    "year": 2025,
     "cites": 11
    },
    {
@@ -268,6 +276,14 @@
     "cites": 11
    },
    {
+    "title": "Unpacking Vibe Coding: Help-Seeking Processes in Student-AI Interactions While Programming",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:Ehil0879vHcC",
+    "authors": "D Rinja, EA Oliveira, S López-Pernas, M Saqr, M Specht, K Misiejuk",
+    "publication": "International Conference on Artificial Intelligence in Education, 515-530, 2026",
+    "year": 2026,
+    "cites": 10
+   },
+   {
     "title": "ForUX: um modelo de fórum de discussão para representações fidedignas de idéias",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:d1gkVwhDpl0C",
     "authors": "EA Oliveira, A Azevedo, J Fonseca, M Godoy, C Alves, AS Gomes",
@@ -276,26 +292,10 @@
     "cites": 10
    },
    {
-    "title": "Unpacking Vibe Coding: Help-Seeking Processes in Student-AI Interactions While Programming",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:Ehil0879vHcC",
-    "authors": "D Rinja, EA Oliveira, S López-Pernas, M Saqr, M Specht, K Misiejuk",
-    "publication": "International Conference on Artificial Intelligence in Education, 515-530, 2026",
-    "year": 2026,
-    "cites": 9
-   },
-   {
     "title": "Facets of AI personalization: A systematic review of fine-tuned large language models for teaching and learning",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:QYdC8u9Cj1oC",
     "authors": "K Misiejuk, S López-Pernas, EA Oliveira, J Delannoy, C Dujardin, ...",
     "publication": "Available at SSRN 5287369, 2025",
-    "year": 2025,
-    "cites": 9
-   },
-   {
-    "title": "Investigating validity and generalisability in trace-based measurement of self-regulated learning: A multidisciplinary study",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:8d8msizDQcsC",
-    "authors": "Y Song, E Oliveira, P De Barba, M Kirley, P Thompson",
-    "publication": "Proceedings of the 15th International Learning Analytics and Knowledge …, 2025",
     "year": 2025,
     "cites": 9
    },
@@ -313,7 +313,7 @@
     "authors": "E Oliveira, PG de Barba",
     "publication": "Annual Conference of the Australasian Society for Computers in Learning in …, 2022",
     "year": 2022,
-    "cites": 8
+    "cites": 9
    },
    {
     "title": "A Tool for Learning: Classroom Use-cases for Generative AI",
@@ -321,7 +321,7 @@
     "authors": "C Honig, S Rios, E Oliveira",
     "publication": "The Chemical Engineer, 2023",
     "year": 2023,
-    "cites": 7
+    "cites": 8
    },
    {
     "title": "Transitioning from motivational goal models to user stories within user-centred software design.",
@@ -329,6 +329,14 @@
     "authors": "EA Oliveira, V Maram, L Sterling",
     "publication": "RESOSY@ APSEC, 2021",
     "year": 2021,
+    "cites": 8
+   },
+   {
+    "title": "Enhancing automated peer code reviews in software engineering education with context-aware generative AI",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:4hFrxpcac9AC",
+    "authors": "P Patel, S Rios, A Valentine, E Oliveira",
+    "publication": "Ascilite Publications, 647-652, 2024",
+    "year": 2024,
     "cites": 7
    },
    {
@@ -372,6 +380,14 @@
     "cites": 6
    },
    {
+    "title": "It takes two to vibe code: Profiling student-AI programming interactions processes and their high order structure",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:lvd772isFD0C",
+    "authors": "K Misiejuk, S López-Pernas, E Oliveira, D Rinja, M Saqr",
+    "publication": "Proceedings of the 26th Koli Calling International Conference on Computing …, 2026",
+    "year": 2026,
+    "cites": 5
+   },
+   {
     "title": "Modeling observation lens in co-occurrence network analysis: Four window approaches and implementations",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:3htObqc8RwsC",
     "authors": "K Misiejuk, EA Oliveira, Y Song, S López-Pernas, M Saqr",
@@ -388,11 +404,11 @@
     "cites": 5
    },
    {
-    "title": "Enhancing automated peer code reviews in software engineering education with context-aware generative AI",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:4hFrxpcac9AC",
-    "authors": "P Patel, S Rios, A Valentine, E Oliveira",
-    "publication": "Ascilite Publications, 647-652, 2024",
-    "year": 2024,
+    "title": "Scaffolding GenAI literacy and fluency at scale: A practical self-assessment framework for personalised learning",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:OTTXONDVkokC",
+    "authors": "C Dal Ponte, N English, K Lyons, EA Oliveira",
+    "publication": "Proceedings of the 1st International Workshop on AI Literacy Education For All, 2025",
+    "year": 2025,
     "cites": 5
    },
    {
@@ -428,11 +444,11 @@
     "cites": 5
    },
    {
-    "title": "Scaffolding GenAI literacy and fluency at scale: A practical self-assessment framework for personalised learning",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:OTTXONDVkokC",
-    "authors": "C Dal Ponte, N English, K Lyons, EA Oliveira",
-    "publication": "Proceedings of the 1st International Workshop on AI Literacy Education For All, 2025",
-    "year": 2025,
+    "title": "Development of an online teaching-focused professional development program for junior teaching staff",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:7T2F9Uy0os0C",
+    "authors": "L Lam, R de Souza, C Sutton, EA Oliveira, G Currie, R Hoult, LM Esfahani, ...",
+    "publication": "Australasian Association for Engineering Education, 2021",
+    "year": 2021,
     "cites": 4
    },
    {
@@ -470,7 +486,7 @@
    {
     "title": "University learning partnerships: Enhancing learning, enabling innovation and addressing challenges in schools",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:XvxMoLDsR5gC",
-    "authors": "A Samson, EA Oliveira",
+    "authors": "A Samson, E Oliveira",
     "publication": "People, partnerships and pedagogies. Proceedings ASCILITE, 531-535, 2023",
     "year": 2023,
     "cites": 3
@@ -481,14 +497,6 @@
     "authors": "A Valentine, E Araujo Oliveira",
     "publication": "ASCILITE, 2023",
     "year": 2023,
-    "cites": 3
-   },
-   {
-    "title": "Development of an online teaching-focused professional development program for junior teaching staff",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:7T2F9Uy0os0C",
-    "authors": "L Lam, R de Souza, C Sutton, EA Oliveira, G Currie, R Hoult, LM Esfahani, ...",
-    "publication": "Australasian Association for Engineering Education, 2021",
-    "year": 2021,
     "cites": 3
    },
    {
@@ -508,6 +516,14 @@
     "cites": 3
    },
    {
+    "title": "Comparing human and LLM ordered coding of qualitative data: How coding differences cascade through temporal analysis",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:8xutWZnSdmoC",
+    "authors": "K Misiejuk, S López-Pernas, EA Oliveira, B Eagan, M Saqr",
+    "publication": "Computers and Education: Artificial Intelligence, 100649, 2026",
+    "year": 2026,
+    "cites": 2
+   },
+   {
     "title": "Profiling Writing Skills at Scale: A Hybrid Stylometry-LLM Pipeline for Formative Feedback",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:r_AWSJRzSzQC",
     "authors": "S Pande, Y Song, K Misiejuk, S López-Pernas, M Saqr, EA Oliveira",
@@ -520,6 +536,14 @@
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:yqoGN6RLRZoC",
     "authors": "D Wu, K Misiejuk, S López-Pernas, G Chen, M Saqr, E Oliveira",
     "publication": "International Conference on Artificial Intelligence in Education, 469-478, 2026",
+    "year": 2026,
+    "cites": 2
+   },
+   {
+    "title": "AI-Assisted Code Review as a Scaffold for Code Quality and Self-Regulated Learning: An Experience Report",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:KbBQZpvPDL4C",
+    "authors": "E Oliveira, M Fu, P Thongtanunam, S López-Pernas, M Saqr",
+    "publication": "Proceedings of the IEEE/ACM 48th International Conference on Software …, 2026",
     "year": 2026,
     "cites": 2
    },
@@ -572,18 +596,26 @@
     "cites": 2
    },
    {
-    "title": "Comparing human and LLM ordered coding of qualitative data: How coding differences cascade through temporal analysis",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:8xutWZnSdmoC",
-    "authors": "K Misiejuk, S López-Pernas, EA Oliveira, B Eagan, M Saqr",
-    "publication": "Computers and Education: Artificial Intelligence, 100649, 2026",
-    "year": 2026,
-    "cites": 1
-   },
-   {
     "title": "Can AI deliver appropriate support for diverse student profiles?: A large-scale evaluation",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:nZcligLrVowC",
     "authors": "S López-Pernas, E Oliveira, K Misiejuk, F Deriba, R Kaliisa, M Saqr",
     "publication": "Computers in Human Behavior: Artificial Humans, 100357, 2026",
+    "year": 2026,
+    "cites": 1
+   },
+   {
+    "title": "GenAI as a learning partner: Supporting self-regulated learning over time without replacing effort",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:a3BOlSfXSfwC",
+    "authors": "Y Song, P de Barba, E Oliveira",
+    "publication": "Learning Letters 8, 73-73, 2026",
+    "year": 2026,
+    "cites": 1
+   },
+   {
+    "title": "Modeling Dynamics of Learning and Learners with the Transition Network Analysis Toolkit",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:P7Ujq4OLJYoC",
+    "authors": "K Misiejuk, S López-Pernas, E Araujo Oliveira, M Saqr",
+    "publication": "International Conference on Artificial Intelligence in Education, 9-15, 2026",
     "year": 2026,
     "cites": 1
    },
@@ -596,10 +628,10 @@
     "cites": 1
    },
    {
-    "title": "AI-Assisted Code Review as a Scaffold for Code Quality and Self-Regulated Learning: An Experience Report",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:KbBQZpvPDL4C",
-    "authors": "E Oliveira, M Fu, P Thongtanunam, S López-Pernas, M Saqr",
-    "publication": "Proceedings of the IEEE/ACM 48th International Conference on Software …, 2026",
+    "title": "The GenAI Skill Bypass: Mapping Divergent Pathways of University Students and Staff AI Literacy",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:F9fV5C73w3QC",
+    "authors": "E Oliveira, N English, T Ryan, K Misiejuk, C Ponte, S López-Pernas, ...",
+    "publication": "arXiv preprint arXiv:2607.05411, 2026",
     "year": 2026,
     "cites": 1
    },
@@ -620,14 +652,6 @@
     "cites": 1
    },
    {
-    "title": "It Takes Two to Vibe Code: Profiling Student-AI Programming Interactions Processes and Their High Order Structure",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:lvd772isFD0C",
-    "authors": "K Misiejuk, S López-Pernas, E Oliveira, D Rinja, M Saqr",
-    "publication": "Proceedings of the 26th Koli Calling International Conference on Computing …, 2026",
-    "year": 2026,
-    "cites": 0
-   },
-   {
     "title": "A GitHub Proxy Framework for Promoting SRL and Student Agency in Software Engineering Capstones",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:5MTHONV0fEkC",
     "authors": "J Lu, K Misiejuk, S López-Pernas, M Saqr, A Vassar, J Renzella, ...",
@@ -638,7 +662,7 @@
    {
     "title": "Blockchain-Based Data Sharing for National Statistics Offices: A Survey and Privacy Governance Evaluated with the Five Safes Framework",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:u-coK7KVo8oC",
-    "authors": "I Sandyawan, F Sigmanova, ZZ Li, EA Oliveira, H Cui",
+    "authors": "S Ignatius, S Fatih, LZ Ziyi, EA Oliveira, H Cui",
     "publication": "Mathematics 14 (16), 3009, 2026",
     "year": 2026,
     "cites": 0
@@ -648,30 +672,6 @@
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:Aul-kAQHnToC",
     "authors": "S López-Pernas, K Misiejuk, E Oliveira, M Saqr",
     "publication": "Open Educational Practices in the Artificial Intelligence Era, 225, 2026",
-    "year": 2026,
-    "cites": 0
-   },
-   {
-    "title": "GenAI as a learning partner: Supporting self-regulated learning over time without replacing effort",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:a3BOlSfXSfwC",
-    "authors": "Y Song, P de Barba, E Oliveira",
-    "publication": "Learning Letters 8, 73-73, 2026",
-    "year": 2026,
-    "cites": 0
-   },
-   {
-    "title": "Modeling Dynamics of Learning and Learners with the Transition Network Analysis Toolkit",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:P7Ujq4OLJYoC",
-    "authors": "K Misiejuk, S López-Pernas, E Araujo Oliveira, M Saqr",
-    "publication": "International Conference on Artificial Intelligence in Education, 9-15, 2026",
-    "year": 2026,
-    "cites": 0
-   },
-   {
-    "title": "The GenAI Skill Bypass: Mapping Divergent Pathways of University Students and Staff AI Literacy",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:F9fV5C73w3QC",
-    "authors": "E Oliveira, N English, T Ryan, K Misiejuk, C Ponte, S López-Pernas, ...",
-    "publication": "arXiv preprint arXiv:2607.05411, 2026",
     "year": 2026,
     "cites": 0
    },
@@ -756,6 +756,14 @@
     "cites": 0
    },
    {
+    "title": "Redesigning Software Architecture and Design Curriculum to Promote Professional Skills Among Software Engineering Students: An Experience Report",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:gVv57TyPmFsC",
+    "authors": "E Araujo Oliveira, A Valentine",
+    "publication": "AAEE, 2022",
+    "year": 2022,
+    "cites": 0
+   },
+   {
     "title": "The Impact of Cognitive Load on Students’ Academic Writing: An Authorship Verification Investigation",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:nVrZBo8bIpAC",
     "authors": "E Araujo Oliveira, P de Barba",
@@ -822,26 +830,26 @@
   ]
  },
  "oo8jF60AAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Andrew Valentine",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 593,
-      "since_2021": 514
+      "all": 610,
+      "since_2021": 530
      }
     },
     {
      "h_index": {
       "all": 12,
-      "since_2021": 10
+      "since_2021": 11
      }
     },
     {
      "i10_index": {
-      "all": 13,
-      "since_2021": 11
+      "all": 14,
+      "since_2021": 12
      }
     }
    ],
@@ -860,7 +868,7 @@
     },
     {
      "year": 2019,
-     "citations": 15
+     "citations": 16
     },
     {
      "year": 2020,
@@ -868,19 +876,19 @@
     },
     {
      "year": 2021,
-     "citations": 47
+     "citations": 48
     },
     {
      "year": 2022,
-     "citations": 60
+     "citations": 61
     },
     {
      "year": 2023,
-     "citations": 72
+     "citations": 75
     },
     {
      "year": 2024,
-     "citations": 123
+     "citations": 125
     },
     {
      "year": 2025,
@@ -888,7 +896,7 @@
     },
     {
      "year": 2026,
-     "citations": 92
+     "citations": 100
     }
    ]
   },
@@ -899,7 +907,7 @@
     "authors": "JA di Lanzo, A Valentine, F Sohel, AYT Yapp, KC Muparadzi, ...",
     "publication": "Computer Applications in Engineering Education 28 (3), 748-763, 2020",
     "year": 2020,
-    "cites": 195
+    "cites": 197
    },
    {
     "title": "Creativity in electrical engineering degree programs: Where is the content?",
@@ -934,20 +942,20 @@
     "cites": 26
    },
    {
+    "title": "Successfully facilitating initiation of industry engagement in activities which involve students in engineering education, through social capital",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:L8Ckcad2t8MC",
+    "authors": "A Valentine, M Marinelli, S Male",
+    "publication": "European Journal of Engineering Education, 2021",
+    "year": 2021,
+    "cites": 22
+   },
+   {
     "title": "Can simple ideation techniques enhance idea generation?",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:9yKSN-GCB0IC",
     "authors": "I Belski, A Hourani, A Valentine, A Belski",
     "publication": "25th Annual Conference of the Australasian Association for Engineering …, 2014",
     "year": 2014,
     "cites": 22
-   },
-   {
-    "title": "Successfully facilitating initiation of industry engagement in activities which involve students in engineering education, through social capital",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:L8Ckcad2t8MC",
-    "authors": "A Valentine, M Marinelli, S Male",
-    "publication": "European Journal of Engineering Education, 2021",
-    "year": 2021,
-    "cites": 21
    },
    {
     "title": "Using VR to teach safety in design: what and how do engineering students learn?",
@@ -995,6 +1003,14 @@
     "authors": "A Valentine, B Williams",
     "publication": "2021 4th International Conference of the Portuguese Society for Engineering …, 2021",
     "year": 2021,
+    "cites": 11
+   },
+   {
+    "title": "Enhancing the measurement of employability in engineering: insights from a systematic literature review",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:YFjsv_pBGBYC",
+    "authors": "S Zhan, E Chapman, A Valentine, S Male",
+    "publication": "European Journal of Engineering Education, 2025",
+    "year": 2025,
     "cites": 10
    },
    {
@@ -1006,11 +1022,11 @@
     "cites": 8
    },
    {
-    "title": "Enhancing the measurement of employability in engineering: insights from a systematic literature review",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:YFjsv_pBGBYC",
-    "authors": "S Zhan, E Chapman, A Valentine, S Male",
-    "publication": "European Journal of Engineering Education, 2025",
-    "year": 2025,
+    "title": "Enhancing Automated Peer Code Reviews in Software Engineering Education with Context-Aware Generative AI",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:maZDTaKrznsC",
+    "authors": "P Patel, S Rios, A Valentine, E Oliveira",
+    "publication": "ASCILITE Publications, 647-652, 2024",
+    "year": 2024,
     "cites": 7
    },
    {
@@ -1046,12 +1062,12 @@
     "cites": 7
    },
    {
-    "title": "Enhancing Automated Peer Code Reviews in Software Engineering Education with Context-Aware Generative AI",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:maZDTaKrznsC",
-    "authors": "P Patel, S Rios, A Valentine, E Oliveira",
-    "publication": "ASCILITE Publications, 647-652, 2024",
-    "year": 2024,
-    "cites": 5
+    "title": "Virtual work integrated learning for engineering students",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:RYcK_YlVTxYC",
+    "authors": "S Male, A Valentine",
+    "publication": "Department of Education, 2019",
+    "year": 2019,
+    "cites": 6
    },
    {
     "title": "Influence of using a pen-and-paper or computer-based approach on engineering students’ self-efficacy during idea generation",
@@ -1222,11 +1238,27 @@
     "cites": 2
    },
    {
+    "title": "Operationalising generic employability frameworks within specific disciplines: a transparent example from engineering",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:ns9cj8rnVeAC",
+    "authors": "S Zhan, E Chapman, A Valentine, S Male",
+    "publication": "European Journal of Engineering Education, 2026",
+    "year": 2026,
+    "cites": 1
+   },
+   {
     "title": "Enhancing Employability in Engineering Education: A Critical Review of the Existing Measurement Instruments",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:blknAaTinKkC",
     "authors": "S Zhan, EC Sally Male, Andrew Valentine",
     "publication": "35th Australasian Association for Engineering Education Annual Confrence, 2024",
     "year": 2024,
+    "cites": 1
+   },
+   {
+    "title": "Mapping engineering education research in Europe",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:vV6vV6tmYwMC",
+    "authors": "N Wint, B Williams, M Murphy, A Valentine",
+    "publication": "Towards a new future in engineering education, new scenarios that european …, 2022",
+    "year": 2022,
     "cites": 1
    },
    {
@@ -1278,14 +1310,6 @@
     "cites": 0
    },
    {
-    "title": "Operationalising generic employability frameworks within specific disciplines: a transparent example from engineering",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:ns9cj8rnVeAC",
-    "authors": "S Zhan, E Chapman, A Valentine, S Male",
-    "publication": "European Journal of Engineering Education, 2026",
-    "year": 2026,
-    "cites": 0
-   },
-   {
     "title": "Retired Engineering Education Research Academics – their Plans and Outcomes",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:O3NaXMp0MMsC",
     "authors": "B Williams, M Murphy, A Valentine",
@@ -1330,6 +1354,14 @@
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:mB3voiENLucC",
     "authors": "A Valentine, EA Oliveira, B Williams",
     "publication": "IEEE TALE 2022, 2022",
+    "year": 2022,
+    "cites": 0
+   },
+   {
+    "title": "Redesigning Software Architecture and Design Curriculum to Promote Professional Skills Among Software Engineering Students: An Experience Report",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:lSLTfruPkqcC",
+    "authors": "E Araujo Oliveira, A Valentine",
+    "publication": "AAEE, 2022",
     "year": 2022,
     "cites": 0
    },
@@ -1392,14 +1424,14 @@
   ]
  },
  "zo2pj7cAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Winn Chow",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 93,
-      "since_2021": 88
+      "all": 97,
+      "since_2021": 92
      }
     },
     {
@@ -1454,7 +1486,7 @@
     },
     {
      "year": 2026,
-     "citations": 30
+     "citations": 32
     }
    ]
   },
@@ -1508,20 +1540,12 @@
     "cites": 5
    },
    {
-    "title": "Needs assessment and design of course management system (CMS) using open and community source frameworks in post-secondary institutions",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:u5HHmVD_uO8C",
-    "authors": "GKW Wong, WWY Chow, KHM Wong, SKK Chow, JCH Lam, HY Cheung",
-    "publication": "Proceedings of the 38th annual ACM SIGUCCS fall conference: navigation and …, 2010",
-    "year": 2010,
-    "cites": 3
-   },
-   {
     "title": "Bridging qualitative rubrics and AI: a binary question framework for criterion-referenced grading in engineering",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:0EnyYjriUFMC",
     "authors": "L Chen, WWY Chow, S Peng, B Fan, S Bandara",
     "publication": "36th Australasian Association for Engineering Education Annual Conference …, 2025",
     "year": 2025,
-    "cites": 2
+    "cites": 4
    },
    {
     "title": "Bridging Engagement and Learning Outcomes",
@@ -1529,7 +1553,15 @@
     "authors": "W Chow, B Xu, A Bhaumik, S Peng, M Guo, S Kurnia",
     "publication": "Pacific Journal of Technology Enhanced Learning 7 (2), 31-32, 2025",
     "year": 2025,
-    "cites": 2
+    "cites": 3
+   },
+   {
+    "title": "Needs assessment and design of course management system (CMS) using open and community source frameworks in post-secondary institutions",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:u5HHmVD_uO8C",
+    "authors": "GKW Wong, WWY Chow, KHM Wong, SKK Chow, JCH Lam, HY Cheung",
+    "publication": "Proceedings of the 38th annual ACM SIGUCCS fall conference: navigation and …, 2010",
+    "year": 2010,
+    "cites": 3
    },
    {
     "title": "Improving early dropout detection in undergraduate students: Exploring key predictors through SHAP values",
@@ -1554,6 +1586,14 @@
     "publication": "2010 International Conference on Educational and Information Technology 2 …, 2010",
     "year": 2010,
     "cites": 2
+   },
+   {
+    "title": "AI Enhanced My Critical Thinking",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:Wp0gIr-vW9MC",
+    "authors": "WWY Chow, S Peng, A Atiq, V Truong, M Guo",
+    "publication": "Auckland University of Technology (AUT) Library, 2026",
+    "year": 2026,
+    "cites": 1
    },
    {
     "title": "Exploring GenAI image generation in engineering: A thematic analysis of ethical and representational biases",
@@ -1588,6 +1628,14 @@
     "cites": 1
    },
    {
+    "title": "Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:aqlVkmm33-oC",
+    "authors": "L Chen, WWY Chow, A Chester, S Bandara, S Peng",
+    "publication": "arXiv preprint arXiv:2612.05542, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
     "title": "Revisiting Academic Source Selection: Habit, Dependency, and Cognitive Effort in the Age of GenAI.",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:Zph67rFs4hoC",
     "authors": "M Guo, W Chow, H Samadi, A Atiq, T Linden",
@@ -1600,6 +1648,30 @@
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:KlAtU1dfN6UC",
     "authors": "M Guo, W Chow, A Atiq, J Burridge, S Male",
     "publication": "Proceedings of the 28th Australasian Computing Education Conference, 192-193, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "“AI Enhanced My Critical Thinking”: Investigating the Paradox of Student Perceptions and Cognitive Offloading in GenAI Use",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:4DMP91E08xMC",
+    "authors": "S Peng, WWY Chow, V Truong, A Atiq, A Chester, ZZ Li",
+    "publication": "Higher Education Research Association, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "Auditing Epistemic Agency",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:qxL8FJ1GzNcC",
+    "authors": "S Peng, WWY Chow",
+    "publication": "Auckland University of Technology (AUT) Library, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "Protecting Autonomy and Competence: Learner Identity and the Struggle between Cognitive Offloading and Effective Practice with GenAI",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:M3ejUd6NZC8C",
+    "authors": "V Truong, W Chow, A Chester, S Peng, Z Li, A Atiq, EJ Holden",
+    "publication": "Auckland University of Technology, 2026",
     "year": 2026,
     "cites": 0
    },
@@ -1684,19 +1756,19 @@
     "cites": 0
    },
    {
+    "title": "Technology-enhanced Learning in Information Systems Education: Innovation and Post-Pandemic Perspectives",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:4TOpqqG69KYC",
+    "authors": "S Kurnia, W Chow, T Linden",
+    "publication": "ASCILITE, 2024",
+    "year": 2024,
+    "cites": 0
+   },
+   {
     "title": "BA: Business Analysis, or Brilliantly Amazing? Trends in Teaching Business Analysis and Gamification to Promote Engagement",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:UeHWp8X0CEIC",
     "authors": "W Chow, S Kurnia, J Marx, M Cheong",
     "publication": null,
     "year": 2024,
-    "cites": 0
-   },
-   {
-    "title": "Technology-enhanced Learning in Information Systems Education: Innovation and Post-Pandemic Perspectives",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zo2pj7cAAAAJ&pagesize=100&citation_for_view=zo2pj7cAAAAJ:4TOpqqG69KYC",
-    "authors": "S Kurnia, W Chow, T Linden",
-    "publication": null,
-    "year": null,
     "cites": 0
    },
    {
@@ -1718,14 +1790,14 @@
   ]
  },
  "p53m_jIAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Geela Venise Fabic Chee",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 138,
-      "since_2021": 88
+      "all": 140,
+      "since_2021": 90
      }
     },
     {
@@ -1784,7 +1856,7 @@
     },
     {
      "year": 2026,
-     "citations": 17
+     "citations": 19
     }
    ]
   },
@@ -1867,7 +1939,7 @@
     "authors": "H Samadi, GVF Chee",
     "publication": "ASCILITE Publications, 529-533, 2024",
     "year": 2024,
-    "cites": 4
+    "cites": 5
    },
    {
     "title": "Interactive oral assessments: Combating ghostwriting in large-scale technical subjects",
@@ -1875,7 +1947,7 @@
     "authors": "H Samadi, GVF Chee",
     "publication": "36th Australasian Association for Engineering Education Annual Conference …, 2025",
     "year": 2025,
-    "cites": 1
+    "cites": 2
    },
    {
     "title": "Parsons Problems for Professional Learners",
@@ -1892,6 +1964,14 @@
     "publication": "International Conference on Computers in Education, 2018",
     "year": 2018,
     "cites": 1
+   },
+   {
+    "title": "Making IOAs work at scale: An evidence-based framework from six semesters of implementation",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=p53m_jIAAAAJ&pagesize=100&citation_for_view=p53m_jIAAAAJ:LkGwnXOMwfcC",
+    "authors": "H Samadi, GVF Chee",
+    "publication": "ASCILITE Publications, 2026",
+    "year": 2026,
+    "cites": 0
    },
    {
     "title": "Large teams, authentic problems: A case study of GenAI educational tool development in software engineering",
@@ -1920,20 +2000,20 @@
   ]
  },
  "Mi79FfQAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "A/Prof Antonette Mendoza",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 1907,
-      "since_2021": 1463
+      "all": 1932,
+      "since_2021": 1482
      }
     },
     {
      "h_index": {
       "all": 22,
-      "since_2021": 19
+      "since_2021": 20
      }
     },
     {
@@ -1982,7 +2062,7 @@
     },
     {
      "year": 2019,
-     "citations": 76
+     "citations": 82
     },
     {
      "year": 2020,
@@ -1994,23 +2074,23 @@
     },
     {
      "year": 2022,
-     "citations": 244
+     "citations": 249
     },
     {
      "year": 2023,
-     "citations": 251
+     "citations": 252
     },
     {
      "year": 2024,
-     "citations": 269
+     "citations": 268
     },
     {
      "year": 2025,
-     "citations": 280
+     "citations": 281
     },
     {
      "year": 2026,
-     "citations": 232
+     "citations": 244
     }
    ]
   },
@@ -2024,6 +2104,14 @@
     "cites": 172
    },
    {
+    "title": "The role of users’ emotions and associated quality goals on appropriation of systems: two case studies",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:qxL8FJ1GzNcC",
+    "authors": "A Mendoza, T Miller, S Pedell, L Sterling",
+    "publication": "24th Australasian Conference on Information Systems (ACIS), 2013",
+    "year": 2013,
+    "cites": 167
+   },
+   {
     "title": "Telework, productivity and wellbeing: an Australian perspective",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:kNdYIx-mwKoC",
     "authors": "R Bosua, M Gloet, S Kurnia, A Mendoza, J Yong",
@@ -2032,20 +2120,12 @@
     "cites": 167
    },
    {
-    "title": "The role of users’ emotions and associated quality goals on appropriation of systems: two case studies",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:qxL8FJ1GzNcC",
-    "authors": "A Mendoza, T Miller, S Pedell, L Sterling",
-    "publication": "24th Australasian Conference on Information Systems (ACIS), 2013",
-    "year": 2013,
-    "cites": 166
-   },
-   {
     "title": "Exploring the adoption of virtual work: the role of virtual work self-efficacy and virtual work climate",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:HoB7MX3m0LUC",
     "authors": "M Adamovic, P Gahan, J Olsen, A Gulyas, D Shallcross, A Mendoza",
     "publication": "The international journal of human resource management 33 (17), 3492-3525, 2022",
     "year": 2022,
-    "cites": 148
+    "cites": 150
    },
    {
     "title": "Emotion-led modelling for people-oriented requirements engineering: the case study of emergency systems",
@@ -2053,7 +2133,7 @@
     "authors": "T Miller, S Pedell, AA Lopez-Lorca, A Mendoza, L Sterling, A Keirnan",
     "publication": "Journal of Systems and Software 105, 54-71, 2015",
     "year": 2015,
-    "cites": 143
+    "cites": 144
    },
    {
     "title": "Hospital bring-your-own-device security challenges and solutions: systematic review of gray literature",
@@ -2061,7 +2141,7 @@
     "authors": "TA Wani, A Mendoza, K Gray",
     "publication": "JMIR mHealth and uHealth 8 (6), e18175, 2020",
     "year": 2020,
-    "cites": 77
+    "cites": 79
    },
    {
     "title": "Software appropriation over time: from adoption to stabilization and beyond",
@@ -2069,7 +2149,7 @@
     "authors": "A Mendoza, J Carroll, L Stern",
     "publication": "The Australasian Journal of Information Systems 16 (2), 4, 2026",
     "year": 2026,
-    "cites": 69
+    "cites": 71
    },
    {
     "title": "Attributes of blended learning environments designed to foster a sense of belonging for higher education students",
@@ -2093,7 +2173,7 @@
     "authors": "AA Lopez-Lorca, T Miller, S Pedell, A Mendoza, A Keirnan, L Sterling",
     "publication": "Proceedings of the 6th International Workshop on Social Software Engineering …, 2014",
     "year": 2014,
-    "cites": 49
+    "cites": 50
    },
    {
     "title": "Telework, productivity and wellbeing",
@@ -2101,7 +2181,7 @@
     "authors": "R Bosua, M Gloet, S Kurnia, A Mendoza, J Yong",
     "publication": "Institute for a Broadband-Enabled Society, 2012",
     "year": 2012,
-    "cites": 36
+    "cites": 37
    },
    {
     "title": "BYOD in hospitals-security issues and mitigation strategies",
@@ -2133,7 +2213,7 @@
     "authors": "E Abedin, A Mendoza, S Karunasekera",
     "publication": "Journal of Theoretical and Applied Electronic Commerce Research 16 (7), 3406 …, 2021",
     "year": 2021,
-    "cites": 31
+    "cites": 32
    },
    {
     "title": "Methods for supporting older users in communicating their emotions at different phases of a living lab project",
@@ -2157,7 +2237,7 @@
     "authors": "F Cataldo, S Chang, A Mendoza, G Buchanan",
     "publication": null,
     "year": 2021,
-    "cites": 26
+    "cites": 27
    },
    {
     "title": "Predicting credibility of online reviews: an integrated approach",
@@ -2173,7 +2253,7 @@
     "authors": "N Isika, A Mendoza, R Bosua",
     "publication": "Proceedings of the Australasian computer science week multiconference, 1-9, 2020",
     "year": 2020,
-    "cites": 24
+    "cites": 25
    },
    {
     "title": "Motivational modelling in software for homelessness: Lessons from an industrial study",
@@ -2200,20 +2280,12 @@
     "cites": 22
    },
    {
-    "title": "Emotional attachment framework for people-oriented software",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:k_IJM867U9cC",
-    "authors": "M Sherkat, A Mendoza, T Miller, R Burrows",
-    "publication": "arXiv preprint arXiv:1803.08171, 2018",
-    "year": 2018,
-    "cites": 20
-   },
-   {
     "title": "Plateaus in long-term appropriation of an information system",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:roLk4NBRz8UC",
     "authors": "A Mendoza",
     "publication": null,
     "year": 2007,
-    "cites": 20
+    "cites": 21
    },
    {
     "title": "Enhancing therapeutic processes in videoconferencing psychotherapy: Interview study of psychologists’ technological perspective",
@@ -2221,7 +2293,15 @@
     "authors": "F Cataldo, A Mendoza, S Chang, G Buchanan, NT Van Dam",
     "publication": "JMIR formative research 7 (1), e40542, 2023",
     "year": 2023,
-    "cites": 19
+    "cites": 20
+   },
+   {
+    "title": "Emotional attachment framework for people-oriented software",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:k_IJM867U9cC",
+    "authors": "M Sherkat, A Mendoza, T Miller, R Burrows",
+    "publication": "arXiv preprint arXiv:1803.08171, 2018",
+    "year": 2018,
+    "cites": 20
    },
    {
     "title": "Psychologically-driven requirements engineering: a case study in depression care",
@@ -2256,6 +2336,22 @@
     "cites": 14
    },
    {
+    "title": "What makes a review credible? Heuristic and systematic factors for the credibility of online reviews",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:BqipwSGYUEgC",
+    "authors": "E Abedin, A Mendoza, S Karunasekera",
+    "publication": null,
+    "year": 2019,
+    "cites": 14
+   },
+   {
+    "title": "A sociotechnical approach to bring-your-own-device security in hospitals: development and pilot testing of a maturity model using mixed methods action research",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:tOudhMTPpwUC",
+    "authors": "TA Wani, A Mendoza, K Gray",
+    "publication": "JMIR Human Factors 12, e71912, 2025",
+    "year": 2025,
+    "cites": 13
+   },
+   {
     "title": "The Potential and Challenges of Integrating Generative AI in Higher Education as Perceived by Teaching Staff: A Phenomenological Study.",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:OU6Ihb5iCvQC",
     "authors": "T Linden, K Yuan, A Mendoza",
@@ -2272,20 +2368,20 @@
     "cites": 13
    },
    {
-    "title": "What makes a review credible? Heuristic and systematic factors for the credibility of online reviews",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:BqipwSGYUEgC",
+    "title": "Credible vs fake: A literature review on differentiating online reviews based on credibility",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:35N4QoGY0k4C",
     "authors": "E Abedin, A Mendoza, S Karunasekera",
     "publication": null,
-    "year": 2019,
+    "year": 2020,
     "cites": 13
    },
    {
-    "title": "A sociotechnical approach to bring-your-own-device security in hospitals: development and pilot testing of a maturity model using mixed methods action research",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:tOudhMTPpwUC",
-    "authors": "TA Wani, A Mendoza, K Gray",
-    "publication": "JMIR Human Factors 12, e71912, 2025",
-    "year": 2025,
-    "cites": 12
+    "title": "Learnability\" as a Positive Influence on Technology Use",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:0EnyYjriUFMC",
+    "authors": "A Mendoza, L Stern, J Carroll",
+    "publication": "IMSCI 2010-4th International Multi-Conference on Society, Cybernetics and …, 2010",
+    "year": 2010,
+    "cites": 13
    },
    {
     "title": "Technology for societal change: evaluating a mobile app addressing the emotional needs of people experiencing homelessness",
@@ -2293,14 +2389,6 @@
     "authors": "R Burrows, A Mendoza, S Pedell, L Sterling, T Miller, A Lopez-Lorca",
     "publication": "Health Informatics Journal 28 (4), 14604582221146720, 2022",
     "year": 2022,
-    "cites": 12
-   },
-   {
-    "title": "Credible vs fake: A literature review on differentiating online reviews based on credibility",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:35N4QoGY0k4C",
-    "authors": "E Abedin, A Mendoza, S Karunasekera",
-    "publication": null,
-    "year": 2020,
     "cites": 12
    },
    {
@@ -2328,19 +2416,19 @@
     "cites": 12
    },
    {
-    "title": "Learnability\" as a Positive Influence on Technology Use",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:0EnyYjriUFMC",
-    "authors": "A Mendoza, L Stern, J Carroll",
-    "publication": "IMSCI 2010-4th International Multi-Conference on Society, Cybernetics and …, 2010",
-    "year": 2010,
-    "cites": 12
-   },
-   {
     "title": "Generative artificial intelligence in higher education: one year later",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:P5F9QuxV20EC",
     "authors": "P Pit, T Linden, A Mendoza",
     "publication": null,
     "year": 2024,
+    "cites": 11
+   },
+   {
+    "title": "Towards a credibility analysis model for online reviews",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:blknAaTinKkC",
+    "authors": "E Abedin, A Mendoza, S Karunasekera",
+    "publication": null,
+    "year": 2019,
     "cites": 11
    },
    {
@@ -2352,20 +2440,20 @@
     "cites": 10
    },
    {
-    "title": "Towards a credibility analysis model for online reviews",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:blknAaTinKkC",
-    "authors": "E Abedin, A Mendoza, S Karunasekera",
-    "publication": null,
-    "year": 2019,
-    "cites": 10
-   },
-   {
     "title": "Appropriation of social media by patients with chronic illness to share knowledge",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:dhFuZR0502QC",
     "authors": "NU Isika, A Mendoza, R Bosua",
     "publication": "Australasian Conference on Information Systems, 1-15, 2015",
     "year": 2015,
     "cites": 10
+   },
+   {
+    "title": "Learning for low carbon living: the potential of mobile learning applications for built environment trades and professionals in Australia",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:hFOr9nPyWt4C",
+    "authors": "T Winfree, P Goldacre, M Sherkat, P Graham, A Mendoza, T Miller",
+    "publication": "Procedia engineering 180, 1773-1783, 2017",
+    "year": 2017,
+    "cites": 8
    },
    {
     "title": "BYOD use and perception among hospital clinicians–A qualitative study",
@@ -2389,14 +2477,6 @@
     "authors": "R Burrows, S Pedell, L Sterling, T Miller, A Mendoza",
     "publication": "Proceedings of European Network of Living Labs, OLLD, 2018",
     "year": 2018,
-    "cites": 7
-   },
-   {
-    "title": "Learning for low carbon living: the potential of mobile learning applications for built environment trades and professionals in Australia",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:hFOr9nPyWt4C",
-    "authors": "T Winfree, P Goldacre, M Sherkat, P Graham, A Mendoza, T Miller",
-    "publication": "Procedia engineering 180, 1773-1783, 2017",
-    "year": 2017,
     "cites": 7
    },
    {
@@ -2440,6 +2520,14 @@
     "cites": 6
    },
    {
+    "title": "Charting the initial digital journeys of students in a new digital environment: a qualitative study",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:B3FOqHPlNUQC",
+    "authors": "R Fadhli, S Chang, A Mendoza",
+    "publication": "Higher Education, 1-21, 2026",
+    "year": 2026,
+    "cites": 5
+   },
+   {
     "title": "Uncovering self-regulated learning patterns in Chatbot-powered environment through a process mining lens",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:5Ul4iDaHHb8C",
     "authors": "Y Lyu, A Armas-Cervantes, A Mendoza",
@@ -2464,14 +2552,6 @@
     "cites": 5
    },
    {
-    "title": "Charting the initial digital journeys of students in a new digital environment: a qualitative study",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:B3FOqHPlNUQC",
-    "authors": "R Fadhli, S Chang, A Mendoza",
-    "publication": "Higher Education, 1-21, 2026",
-    "year": 2026,
-    "cites": 4
-   },
-   {
     "title": "Phenomenological study of generative AI in higher education as perceived by academics",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:4fKUyHm3Qg0C",
     "authors": "T Linden, MK Yuan, A Mendoza",
@@ -2480,10 +2560,10 @@
     "cites": 4
    },
    {
-    "title": "Emotionalism in software engineering.",
+    "title": "Emotionalism in software engineering",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:dfsIfKJdRG4C",
     "authors": "M Sherkat",
-    "publication": "University of Melbourne, Parkville, Victoria, Australia, 2019",
+    "publication": null,
     "year": 2019,
     "cites": 4
    },
@@ -2536,10 +2616,26 @@
     "cites": 3
    },
    {
+    "title": "Comparing International Students’ Information Behaviour Research in Global North and Global South: A Systematic Review",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:vRqMK49ujn8C",
+    "authors": "R Fadhli, S Chang, A Mendoza",
+    "publication": "Journal of Studies in International Education 30 (3), 357-379, 2026",
+    "year": 2026,
+    "cites": 2
+   },
+   {
     "title": "Inclusive Curricula: A Framework and Recommendations to Promote Students’ Sense of Belonging in Blended-Learning Environments",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:LPZeul_q3PIC",
     "authors": "A Mendoza, A Venables, T Linden",
     "publication": "Society for Research and Knowledge Management, 2026",
+    "year": 2026,
+    "cites": 2
+   },
+   {
+    "title": "The cognitive and social dynamics of social correction of misinformation: a scoping review",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:sSrBHYA8nusC",
+    "authors": "S Vithanage, K Ransom, A Mendoza, S Karunasekera",
+    "publication": "Behaviour & Information Technology, 1-20, 2026",
     "year": 2026,
     "cites": 2
    },
@@ -2632,28 +2728,20 @@
     "cites": 2
    },
    {
+    "title": "A Long-term Model for Technology Appropriation: Influences and Implications",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:_kc_bZDykSQC",
+    "authors": "A Mendoza",
+    "publication": "University of Melbourne, Department of Computer Science and Software Engineering, 2011",
+    "year": 2011,
+    "cites": 2
+   },
+   {
     "title": "The role of social networks and artefacts in technology appropriation",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:ULOm3_A8WrAC",
     "authors": "R Bosua, A Mendoza",
     "publication": null,
     "year": 2010,
     "cites": 2
-   },
-   {
-    "title": "Comparing International Students’ Information Behaviour Research in Global North and Global South: A Systematic Review",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:vRqMK49ujn8C",
-    "authors": "R Fadhli, S Chang, A Mendoza",
-    "publication": "Journal of Studies in International Education 30 (3), 357-379, 2026",
-    "year": 2026,
-    "cites": 1
-   },
-   {
-    "title": "The cognitive and social dynamics of social correction of misinformation: a scoping review",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:sSrBHYA8nusC",
-    "authors": "S Vithanage, K Ransom, A Mendoza, S Karunasekera",
-    "publication": "Behaviour & Information Technology, 1-20, 2026",
-    "year": 2026,
-    "cites": 1
    },
    {
     "title": "Towards Better Truth Discernment on Social Media",
@@ -2693,14 +2781,6 @@
     "authors": "SL Mekala, A Mendoza, R Bosua",
     "publication": null,
     "year": 2015,
-    "cites": 1
-   },
-   {
-    "title": "A Long-term Model for Technology Appropriation: Influences and Implications",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:_kc_bZDykSQC",
-    "authors": "A Mendoza",
-    "publication": "University of Melbourne, Department of Computer Science and Software Engineering, 2011",
-    "year": 2011,
     "cites": 1
    },
    {
@@ -2832,6 +2912,14 @@
     "cites": 0
    },
    {
+    "title": "Person, environment, and virtual work adoption: Back to basics",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&cstart=100&pagesize=100&citation_for_view=Mi79FfQAAAAJ:7PzlFSSx8tAC",
+    "authors": "J OLSEN, P Gahan, A Gulyas, D Shallcross, A Mendoza",
+    "publication": null,
+    "year": 2015,
+    "cites": 0
+   },
+   {
     "title": "Using\" must\" and\" may\" summaries to detect data races in Java bytecode that does not rely on the synchronized construct",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&cstart=100&pagesize=100&citation_for_view=Mi79FfQAAAAJ:QIV2ME_5wuYC",
     "authors": "DAW Clarke, T Miller, A Mendoza",
@@ -2886,26 +2974,18 @@
     "publication": null,
     "year": null,
     "cites": 0
-   },
-   {
-    "title": "Person, environment, and virtual work adoption: Back to basics",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&cstart=100&pagesize=100&citation_for_view=Mi79FfQAAAAJ:7PzlFSSx8tAC",
-    "authors": "JE Olsen, MA Gulyas, P Gahan, D Shallcross, A Mendoza",
-    "publication": null,
-    "year": null,
-    "cites": 0
    }
   ]
  },
  "s4NGl1EAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Stella Peng",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 40,
-      "since_2021": 40
+      "all": 44,
+      "since_2021": 44
      }
     },
     {
@@ -2944,7 +3024,7 @@
     },
     {
      "year": 2026,
-     "citations": 7
+     "citations": 9
     }
    ]
   },
@@ -2966,20 +3046,12 @@
     "cites": 10
    },
    {
-    "title": "An Exploratory Study on IT Capability for Sustainable Innovations in Non-Profit Organizations",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s4NGl1EAAAAJ&pagesize=100&citation_for_view=s4NGl1EAAAAJ:2osOgNQ5qMEC",
-    "authors": "X Peng, S Kurnia, D Samson, T Cui",
-    "publication": "Australasian Conference on Information Systems, 2022",
-    "year": 2022,
-    "cites": 3
-   },
-   {
     "title": "Bridging Qualitative Rubrics and AI: A Binary Question Framework for Criterion-Referenced Grading in Engineering",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s4NGl1EAAAAJ&pagesize=100&citation_for_view=s4NGl1EAAAAJ:ufrVoPGSRksC",
     "authors": "L Chen, WWY Chow, S Peng, B Fan, S Bandara",
     "publication": "36th Australasian Association For Engineering Education Annual Conference, 2025",
     "year": 2025,
-    "cites": 2
+    "cites": 4
    },
    {
     "title": "Bridging Engagement and Learning Outcomes: Evaluating ERPsim’s Effectiveness in Information Systems Education",
@@ -2987,7 +3059,15 @@
     "authors": "W Chow, B Xu, A Bhaumik, S Peng, M Guo, S Kurnia",
     "publication": "Pacific Journal of Technology Enhanced Learning 7 (2), 31-32, 2025",
     "year": 2025,
-    "cites": 2
+    "cites": 3
+   },
+   {
+    "title": "An Exploratory Study on IT Capability for Sustainable Innovations in Non-Profit Organizations",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s4NGl1EAAAAJ&pagesize=100&citation_for_view=s4NGl1EAAAAJ:2osOgNQ5qMEC",
+    "authors": "X Peng, S Kurnia, D Samson, T Cui",
+    "publication": "Australasian Conference on Information Systems, 2022",
+    "year": 2022,
+    "cites": 3
    },
    {
     "title": "Exploring IT-Enabled Sustainability-Oriented Innovation: A Case Study",
@@ -3006,6 +3086,14 @@
     "cites": 2
    },
    {
+    "title": "AI Enhanced My Critical Thinking",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s4NGl1EAAAAJ&pagesize=100&citation_for_view=s4NGl1EAAAAJ:hqOjcs7Dif8C",
+    "authors": "WWY Chow, S Peng, A Atiq, V Truong, M Guo",
+    "publication": "Auckland University of Technology (AUT) Library, 2026",
+    "year": 2026,
+    "cites": 1
+   },
+   {
     "title": "Developing IT-Enabled Sustainable Innovations: Complementarity Between Sustainability and Technology Orientations",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s4NGl1EAAAAJ&pagesize=100&citation_for_view=s4NGl1EAAAAJ:qjMakFHDy7sC",
     "authors": "X Peng, S Kurnia, D Samson, T Cui",
@@ -3014,10 +3102,26 @@
     "cites": 1
    },
    {
-    "title": "AI Enhanced My Critical Thinking",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s4NGl1EAAAAJ&pagesize=100&citation_for_view=s4NGl1EAAAAJ:hqOjcs7Dif8C",
-    "authors": "WWY Chow, S Peng, A Atiq, V Truong, M Guo",
-    "publication": "Auckland University of Technology (AUT) Library, 2026",
+    "title": "Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s4NGl1EAAAAJ&pagesize=100&citation_for_view=s4NGl1EAAAAJ:5nxA0vEk-isC",
+    "authors": "L Chen, WWY Chow, A Chester, S Bandara, S Peng",
+    "publication": "arXiv preprint arXiv:2612.05542, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "“AI Enhanced My Critical Thinking”: Investigating the Paradox of Student Perceptions and Cognitive Offloading in GenAI Use",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s4NGl1EAAAAJ&pagesize=100&citation_for_view=s4NGl1EAAAAJ:8k81kl-MbHgC",
+    "authors": "S Peng, WWY Chow, V Truong, A Atiq, A Chester, ZZ Li",
+    "publication": "Higher Education Research Association, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "Protecting Autonomy and Competence: Learner Identity and the Struggle between Cognitive Offloading and Effective Practice with GenAI",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s4NGl1EAAAAJ&pagesize=100&citation_for_view=s4NGl1EAAAAJ:0EnyYjriUFMC",
+    "authors": "V Truong, W Chow, A Chester, S Peng, Z Li, A Atiq, EJ Holden",
+    "publication": "Auckland University of Technology, 2026",
     "year": 2026,
     "cites": 0
    },
@@ -3104,14 +3208,14 @@
   ]
  },
  "rgJhCE4AAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Vi Truong",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 346,
-      "since_2021": 331
+      "all": 351,
+      "since_2021": 336
      }
     },
     {
@@ -3162,11 +3266,11 @@
     },
     {
      "year": 2025,
-     "citations": 50
+     "citations": 51
     },
     {
      "year": 2026,
-     "citations": 47
+     "citations": 50
     }
    ]
   },
@@ -3177,7 +3281,7 @@
     "authors": "CM Stracke, B Daniel, SH Gema, B Aras, CS Ramesh, SC Cécile, ...",
     "publication": "Sustainability 14 (3), 2022",
     "year": 2022,
-    "cites": 116
+    "cites": 118
    },
    {
     "title": "Impact of COVID-19 on Formal Education: An International Review of Practices and Potentials of Open Education at a Distance",
@@ -3185,7 +3289,7 @@
     "authors": "CM Stracke, RC Sharma, A Bozkurt, D Burgos, CS Cassafieres, ...",
     "publication": "The International Review of Research in Open and Distributed Learning 4 (23 …, 2022",
     "year": 2022,
-    "cites": 100
+    "cites": 101
    },
    {
     "title": "A translator for American sign language to text and speech",
@@ -3193,7 +3297,7 @@
     "authors": "VNT Truong, CK Yang, QV Tran",
     "publication": "2016 IEEE 5th Global Conference on Consumer Electronics, 1-2, 2016",
     "year": 2016,
-    "cites": 72
+    "cites": 73
    },
    {
     "title": "Developing institutional open educational resource repositories in Vietnam: Opportunities and challenges",
@@ -3244,6 +3348,14 @@
     "cites": 1
    },
    {
+    "title": "AI Enhanced My Critical Thinking",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rgJhCE4AAAAJ&pagesize=100&citation_for_view=rgJhCE4AAAAJ:YOwf2qJgpHMC",
+    "authors": "WWY Chow, S Peng, A Atiq, V Truong, M Guo",
+    "publication": "Auckland University of Technology (AUT) Library, 2026",
+    "year": 2026,
+    "cites": 1
+   },
+   {
     "title": "Impact of COVID-19 on formal education: an international review of practices and potentials of open education at a distance",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rgJhCE4AAAAJ&pagesize=100&citation_for_view=rgJhCE4AAAAJ:hqOjcs7Dif8C",
     "authors": "RC Sharma, A Bozkurt, D Burgos, CS Cassafieres, AI dos Santos, ...",
@@ -3252,10 +3364,18 @@
     "cites": 1
    },
    {
-    "title": "AI Enhanced My Critical Thinking",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rgJhCE4AAAAJ&pagesize=100&citation_for_view=rgJhCE4AAAAJ:YOwf2qJgpHMC",
-    "authors": "WWY Chow, S Peng, A Atiq, V Truong, M Guo",
-    "publication": "Auckland University of Technology (AUT) Library, 2026",
+    "title": "“AI Enhanced My Critical Thinking”: Investigating the Paradox of Student Perceptions and Cognitive Offloading in GenAI Use",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rgJhCE4AAAAJ&pagesize=100&citation_for_view=rgJhCE4AAAAJ:M3ejUd6NZC8C",
+    "authors": "S Peng, WWY Chow, V Truong, A Atiq, A Chester, ZZ Li",
+    "publication": "Higher Education Research Association, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "Protecting Autonomy and Competence: Learner Identity and the Struggle between Cognitive Offloading and Effective Practice with GenAI",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rgJhCE4AAAAJ&pagesize=100&citation_for_view=rgJhCE4AAAAJ:_kc_bZDykSQC",
+    "authors": "V Truong, W Chow, A Chester, S Peng, Z Li, A Atiq, EJ Holden",
+    "publication": "Auckland University of Technology, 2026",
     "year": 2026,
     "cites": 0
    },
@@ -3281,6 +3401,14 @@
     "authors": "V Truong",
     "publication": "The Open Education Global Conference 2023: Building a sustainable world …, 2023",
     "year": 2023,
+    "cites": 0
+   },
+   {
+    "title": "Impact of COVID-19 on Formal Education: An International Review of Practices and Potentials of Open Education at a Distance",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rgJhCE4AAAAJ&pagesize=100&citation_for_view=rgJhCE4AAAAJ:4TOpqqG69KYC",
+    "authors": "MS Ramírez Montoya, CM Stracke, R Chander Sharma, A Bozkurt, ...",
+    "publication": null,
+    "year": 2022,
     "cites": 0
    },
    {
@@ -3358,14 +3486,14 @@
   ]
  },
  "S4VbbVEAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Tanya Linden",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 607,
-      "since_2021": 465
+      "all": 621,
+      "since_2021": 479
      }
     },
     {
@@ -3376,8 +3504,8 @@
     },
     {
      "i10_index": {
-      "all": 18,
-      "since_2021": 12
+      "all": 19,
+      "since_2021": 13
      }
     }
    ],
@@ -3488,11 +3616,11 @@
     },
     {
      "year": 2025,
-     "citations": 132
+     "citations": 130
     },
     {
      "year": 2026,
-     "citations": 132
+     "citations": 145
     }
    ]
   },
@@ -3503,7 +3631,7 @@
     "authors": "T Keane, T Linden, P Hernandez-Martinez, A Molnar, A Blicblau",
     "publication": "Education and Information Technologies 28 (1), 857-877, 2023",
     "year": 2023,
-    "cites": 84
+    "cites": 87
    },
    {
     "title": "Scrum-Based Learning Environment: Fostering Self-Regulated Learning",
@@ -3530,6 +3658,14 @@
     "cites": 37
    },
    {
+    "title": "University Students’ Experiences and Reflections of Technology in Their Transition to Online Learning during the Global Pandemic",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:mVmsd5A6BfQC",
+    "authors": "T Keane, T Linden, P Hernandez-Martinez, A Molnar",
+    "publication": "Education Sciences 12 (7), 453, 2022",
+    "year": 2022,
+    "cites": 32
+   },
+   {
     "title": "Composing Multimedia Artefacts for Reuse",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:u5HHmVD_uO8C",
     "authors": "JL Cybulski, T Linden",
@@ -3538,20 +3674,20 @@
     "cites": 32
    },
    {
-    "title": "University Students’ Experiences and Reflections of Technology in Their Transition to Online Learning during the Global Pandemic",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:mVmsd5A6BfQC",
-    "authors": "T Keane, T Linden, P Hernandez-Martinez, A Molnar",
-    "publication": "Education Sciences 12 (7), 453, 2022",
-    "year": 2022,
-    "cites": 31
-   },
-   {
     "title": "Adapting to the new normal: Understanding the impact of COVID-19 on technology usage and human behaviour",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:-f6ydRqryjwC",
     "authors": "S Nawaz, J Bhowmik, T Linden, M Mitchell",
     "publication": "Entertainment Computing 51, 100726, 2024",
     "year": 2024,
-    "cites": 27
+    "cites": 29
+   },
+   {
+    "title": "Validation of a modified problematic use of mobile phones scale to examine problematic smartphone use and dependence",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:qUcmZB5y_30C",
+    "authors": "S Nawaz, J Bhowmik, T Linden, M Mitchell",
+    "publication": "Heliyon 10 (2), 2024",
+    "year": 2024,
+    "cites": 28
    },
    {
     "title": "Learning systems design with UML and patterns",
@@ -3562,20 +3698,12 @@
     "cites": 27
    },
    {
-    "title": "Validation of a modified problematic use of mobile phones scale to examine problematic smartphone use and dependence",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:qUcmZB5y_30C",
-    "authors": "S Nawaz, J Bhowmik, T Linden, M Mitchell",
-    "publication": "Heliyon 10 (2), 2024",
-    "year": 2024,
-    "cites": 26
-   },
-   {
     "title": "Exploring the impact of smartphone dependency on real-life recreational activities: A theory of planned behaviour study",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:4JMBOYKVnBMC",
     "authors": "S Nawaz, J Bhowmik, T Linden, M Mitchell",
     "publication": "Entertainment Computing 52, 100906, 2025",
     "year": 2025,
-    "cites": 24
+    "cites": 25
    },
    {
     "title": "Teaching high school students artificial intelligence by programming Chatbots",
@@ -3618,6 +3746,14 @@
     "cites": 11
    },
    {
+    "title": "Creating visualizations from multimedia building blocks: A simple approach to teaching programming concepts",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:9yKSN-GCB0IC",
+    "authors": "T Linden, R Lederman",
+    "publication": "Information Systems Educators Conference (ISECon 2011), 2011",
+    "year": 2011,
+    "cites": 11
+   },
+   {
     "title": "Application of Grounded Theory to exploring multimedia design practices",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:d1gkVwhDpl0C",
     "authors": "T Linden, J Cybulski",
@@ -3626,28 +3762,20 @@
     "cites": 11
    },
    {
+    "title": "Exploring smartphone usage patterns and perceived dependency: A cross-sectional study in Australia",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:bEWYMUwI8FkC",
+    "authors": "S Nawaz, M Mitchell, T Linden, J Bhowmik",
+    "publication": "Acta Psychologica 257, 105100, 2025",
+    "year": 2025,
+    "cites": 10
+   },
+   {
     "title": "A Study of Critical Success Factors for Enterprise Systems Implementation by SMEs",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:HDshCWvjkbEC",
     "authors": "S Huang, S Kurnia, T Linden, T Linden",
     "publication": "PACIS 2018 Proceedings, Yokohama, Japan, June, 26-30, 2018",
     "year": 2018,
     "cites": 10
-   },
-   {
-    "title": "Creating visualizations from multimedia building blocks: A simple approach to teaching programming concepts",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:9yKSN-GCB0IC",
-    "authors": "T Linden, R Lederman",
-    "publication": "Information Systems Educators Conference (ISECon 2011), 2011",
-    "year": 2011,
-    "cites": 10
-   },
-   {
-    "title": "Exploring smartphone usage patterns and perceived dependency: A cross-sectional study in Australia",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:bEWYMUwI8FkC",
-    "authors": "S Nawaz, M Mitchell, T Linden, J Bhowmik",
-    "publication": "Acta Psychologica 257, 105100, 2025",
-    "year": 2025,
-    "cites": 9
    },
    {
     "title": "Engaging Primary Girls in STEM: Best practice implementation, innovations, and gaps in Victorian classrooms.",
@@ -3730,6 +3858,14 @@
     "cites": 5
    },
    {
+    "title": "Special issue editorial: Initial studies on the applications of generative AI in education",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:blknAaTinKkC",
+    "authors": "M Grandbastien, A Horbach, T Jansen, T Linden",
+    "publication": "Education and Information Technologies 31 (6), 1787-1791, 2026",
+    "year": 2026,
+    "cites": 4
+   },
+   {
     "title": "Phenomenological study of Generative AI in Higher Education as Perceived by Academics",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:R3hNpaxXUhUC",
     "authors": "T Linden, MK Yuan, A Mendoza",
@@ -3750,14 +3886,6 @@
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:NMxIlDl6LWMC",
     "authors": "S Nawaz, T Linden, M Mitchell, J Bhowmik",
     "publication": "Social Sciences & Humanities Open 13, 102569, 2026",
-    "year": 2026,
-    "cites": 3
-   },
-   {
-    "title": "Special issue editorial: Initial studies on the applications of generative AI in education",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:blknAaTinKkC",
-    "authors": "M Grandbastien, A Horbach, T Jansen, T Linden",
-    "publication": "Education and Information Technologies 31 (6), 1787-1791, 2026",
     "year": 2026,
     "cites": 3
    },
@@ -3850,6 +3978,22 @@
     "cites": 2
    },
    {
+    "title": "Navigating AI’s Educational Future: Expert Scenarios and Implications for Teaching and Teacher Preparation",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:RGFaLdJalmkC",
+    "authors": "J Malyn-Smith, J Torrington, M Webb, D Butler, J Lee, P Tiernan, ...",
+    "publication": "Computers and Education Open, 100422, 2026",
+    "year": 2026,
+    "cites": 1
+   },
+   {
+    "title": "Implementing Personalized Learning Pathways as Informed by the 5E Model: Digital Tools to the Rescue!",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:YFjsv_pBGBYC",
+    "authors": "C Tipple, T Linden",
+    "publication": "INFORMATION SYSTEMS EDUCATION JOURNAL 24 (3), 32-47, 2026",
+    "year": 2026,
+    "cites": 1
+   },
+   {
     "title": "Evaluating the Precision and Bias in AI-Related Facebook Advertising: A Comprehensive Analysis",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:TQgYirikUcIC",
     "authors": "SS Roy, T Linden",
@@ -3890,6 +4034,14 @@
     "cites": 1
    },
    {
+    "title": "Artificial Intelligence (AI) Literacy for Teaching and Learning: Towards a Pedagogical",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:lSLTfruPkqcC",
+    "authors": "M Webb, M Bower, AA Carvalho, FM Røkenes, J Torrington, JD Cohen, ...",
+    "publication": "Rethinking Education Through the Lens of AI and Other Breakthrough …, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
     "title": "Revisiting Pedagogical Content Knowledge (PCK) development for the age of Generative AI",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:NaGl4SEjCO4C",
     "authors": "ME Webb, K MacCallum, J Torrington, D Butler, C Shelton, J Lee, ...",
@@ -3898,26 +4050,10 @@
     "cites": 0
    },
    {
-    "title": "Navigating AI’s Educational Future: Expert Scenarios and Implications for Teaching and Teacher Preparation",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:RGFaLdJalmkC",
-    "authors": "J Malyn-Smith, J Torrington, M Webb, D Butler, J Lee, P Tiernan, ...",
-    "publication": "Computers and Education Open, 100422, 2026",
-    "year": 2026,
-    "cites": 0
-   },
-   {
     "title": "Examining smartphone usage behaviour in the COVID-19 era: Implications for post-pandemic usage and dependence patterns",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:hMod-77fHWUC",
     "authors": "S Nawaz, M Mitchell, T Linden, J Bhowmik",
     "publication": "Social Sciences & Humanities Open 13, 102559, 2026",
-    "year": 2026,
-    "cites": 0
-   },
-   {
-    "title": "Implementing Personalized Learning Pathways as Informed by the 5E Model: Digital Tools to the Rescue!",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:YFjsv_pBGBYC",
-    "authors": "C Tipple, T Linden",
-    "publication": "INFORMATION SYSTEMS EDUCATION JOURNAL 24 (3), 32-47, 2026",
     "year": 2026,
     "cites": 0
    },
@@ -3935,6 +4071,14 @@
     "authors": "M Guo, W Chow, H Samadi, A Atiq, T Linden",
     "publication": "Information Systems Education Journal (ISEDJ) 24 (4), 4-21, 2026",
     "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "Artificial Intelligence (AI) Literacy for Teaching and Learning: Towards a Pedagogical Framework",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=S4VbbVEAAAAJ&pagesize=100&citation_for_view=S4VbbVEAAAAJ:RYcK_YlVTxYC",
+    "authors": "M Webb, M Bower, AA Carvalho, FM Røkenes, J Torrington, JD Cohen, ...",
+    "publication": "Open Conference on Computers in Education, 51-57, 2025",
+    "year": 2025,
     "cites": 0
    },
    {
@@ -4052,14 +4196,14 @@
   ]
  },
  "na0g1r8AAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Rod Dilnutt",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 586,
-      "since_2021": 445
+      "all": 596,
+      "since_2021": 455
      }
     },
     {
@@ -4110,11 +4254,11 @@
     },
     {
      "year": 2012,
-     "citations": 23
+     "citations": 24
     },
     {
      "year": 2013,
-     "citations": 15
+     "citations": 14
     },
     {
      "year": 2014,
@@ -4166,7 +4310,7 @@
     },
     {
      "year": 2026,
-     "citations": 93
+     "citations": 103
     }
    ]
   },
@@ -4177,7 +4321,7 @@
     "authors": "S Kurnia, S Kotusev, G Shanks, R Dilnutt, S Milton",
     "publication": "Information and software technology 134, 106536, 2021",
     "year": 2021,
-    "cites": 59
+    "cites": 60
    },
    {
     "title": "Enterprise Architecture Artifacts as Boundary Objects: An Empirical Analysis",
@@ -4185,7 +4329,15 @@
     "authors": "S Kotusev, S Kurnia, R Dilnutt",
     "publication": "Information and Software Technology, 2023",
     "year": 2023,
-    "cites": 53
+    "cites": 54
+   },
+   {
+    "title": "The practical roles of enterprise architecture artifacts: A classification and relationship",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:ZeXyd9-uunAC",
+    "authors": "S Kotusev, S Kurnia, R Dilnutt",
+    "publication": "Information and Software Technology 147, 106897, 2022",
+    "year": 2022,
+    "cites": 48
    },
    {
     "title": "Artifacts, activities, benefits and blockers: Exploring enterprise architecture practice in depth",
@@ -4194,14 +4346,6 @@
     "publication": "Proceedings of the 53rd Hawaii International Conference on System Sciences, 2020",
     "year": 2020,
     "cites": 48
-   },
-   {
-    "title": "The practical roles of enterprise architecture artifacts: A classification and relationship",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:ZeXyd9-uunAC",
-    "authors": "S Kotusev, S Kurnia, R Dilnutt",
-    "publication": "Information and Software Technology 147, 106897, 2022",
-    "year": 2022,
-    "cites": 45
    },
    {
     "title": "Surviving the information explosion [knowledge management]",
@@ -4225,7 +4369,7 @@
     "authors": "S Kotusev, K S., R Dilnutt, G Shanks",
     "publication": "Communications of the Association for Information Systems, 2021",
     "year": 2021,
-    "cites": 38
+    "cites": 39
    },
    {
     "title": "Enterprise content management: Supporting knowledge management capability",
@@ -4257,7 +4401,7 @@
     "authors": "S Kotusev, S Kurnia, R Dilnutt, R van de Wetering",
     "publication": "Business & Information Systems Engineering, 2023",
     "year": 2023,
-    "cites": 20
+    "cites": 21
    },
    {
     "title": "The Role of Engagement in Achieving Business-IT Alignment Through Practicing Enterprise Architecture",
@@ -4337,7 +4481,7 @@
     "authors": "ABM Nayeem, R Dilnutt, Y Bokil",
     "publication": "34th Australasian Conference on Information Systems, 2023",
     "year": 2023,
-    "cites": 5
+    "cites": 6
    },
    {
     "title": "Three reasons why COVID-19 data in Indonesia are unreliable and how to fix them",
@@ -4460,6 +4604,14 @@
     "cites": 2
    },
    {
+    "title": "Enhancing Digital Literacy in Supply Chain Management: A Case Study of an Indonesian Port Corporation",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:_Qo2XoVZTnwC",
+    "authors": "S Kurnia, A Wicaksana, R Dilnutt, R Adnan, AN Hidayanto, A Lawi, ...",
+    "publication": "Australasian Conference on Information Systems, 2022",
+    "year": 2022,
+    "cites": 2
+   },
+   {
     "title": "Identifying Enablers and Barriers to Achieving Business-IT Alignment Through Enterprise Architecture Practice",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:HDshCWvjkbEC",
     "authors": "C Alphonso, S Kurnia, R Dilnutt",
@@ -4490,6 +4642,14 @@
     "publication": "International Journal on Knowledge, Culture and Change Management, 2009",
     "year": 2009,
     "cites": 2
+   },
+   {
+    "title": "A Taxonomic Review of Enterprise Architecture Literature for ESG-Oriented Transformation",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:nb7KW1ujOQ8C",
+    "authors": "M Alsherhri, R Dilnutt, S Kurnia",
+    "publication": "Australasian Conference on Information Systems, 2025",
+    "year": 2025,
+    "cites": 1
    },
    {
     "title": "Stakeholder Engagement in Enterprise Architecture: Enablers and Barriers in the Private Sector",
@@ -4524,20 +4684,52 @@
     "cites": 1
    },
    {
-    "title": "Enhancing Digital Literacy in Supply Chain Management: A Case Study of an Indonesian Port Corporation",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:_Qo2XoVZTnwC",
-    "authors": "S Kurnia, A Wicaksana, R Dilnutt, R Adnan, AN Hidayanto, A Lawi, ...",
-    "publication": "Australasian Conference on Information Systems, 2022",
-    "year": 2022,
-    "cites": 1
-   },
-   {
     "title": "Strategic Leverage of Engineering Knowledge through Taxonomy Governance",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:35N4QoGY0k4C",
     "authors": "R DILNUTT",
     "publication": "International Conference for Systemics, Cybernetics and Informatics 7 (5), 2009",
     "year": 2009,
     "cites": 1
+   },
+   {
+    "title": "The influence of DevOps practices on enterprise architecture governance and agility in large organisations’",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:tS2w5q8j5-wC",
+    "authors": "D Lu, H Wang, J Zhang, OM Wang, L Shen, R Dilnutt",
+    "publication": "Enterprise Architecture Professional Journal, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "Enterprise Architecture as a Governance Mechanism for ESG Data Compliance",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:vRqMK49ujn8C",
+    "authors": "M Alsherhri, R Dilnutt, S Kurnia",
+    "publication": "Australasian Conference on Information Systems 37, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "Governing Sustainable AI Infrastructure: A Geographically Asymmetric Design for Auditable Workload Placement",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:08ZZubdj9fEC",
+    "authors": "U Chakraborty, R Dilnutt",
+    "publication": "Australasian Conference on Information Systems 37, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "From Practice to Proposition: Enterprise Architecture as a Mid-Range Theory in Information Systems Research",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:tOudhMTPpwUC",
+    "authors": "ABM Nayeem, R Dilnutt, S Kurnia",
+    "publication": "Australasian Conference on Information Systems 37, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "Embedding AI in TOGAF® Phase G: A Conceptual Model for Continuous Architecture Assurance",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:l7t_Zn2s7bgC",
+    "authors": "Y Li, L Teng, Y Zheng, R Dilnutt",
+    "publication": "Australasian Conference on Information Systems 37, 2026",
+    "year": 2026,
+    "cites": 0
    },
    {
     "title": "Bridging the Gap: Evaluating and Extending the GREAN Framework's Capacity to Support AASB Sustainability Disclosure Compliance",
@@ -4616,14 +4808,6 @@
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:dshw04ExmUIC",
     "authors": "R Dilnutt, I Simon, B Simon-Hatala",
     "publication": "The 36th Australasian Association for Engineering Education Annual Conference, 2025",
-    "year": 2025,
-    "cites": 0
-   },
-   {
-    "title": "A Taxonomic Review of Enterprise Architecture Literature for ESG-Oriented Transformation",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:nb7KW1ujOQ8C",
-    "authors": "M Alsherhri, R Dilnutt, S Kurnia",
-    "publication": "Australasian Conference on Information Systems, 2025",
     "year": 2025,
     "cites": 0
    },
@@ -4860,6 +5044,14 @@
     "cites": 0
    },
    {
+    "title": "Investigating Enterprise Architecture Practice for Big Data Analytics Implementation",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:K3LRdlH-MEoC",
+    "authors": "S Kurnia, B Adhytia, R Dilnutt, AN Hidayanto",
+    "publication": "Association for Information Systems (AIS), 2022",
+    "year": 2022,
+    "cites": 0
+   },
+   {
     "title": "Closing the digital skills gap of young port workers: a study of Makassar port",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:pqnbT2bcN3wC",
     "authors": "S Kurnia, AN Hidayanto, A Lawi, R Dilnutt",
@@ -4925,7 +5117,7 @@
    },
    {
     "title": "A TOGAF® ADM Perspective on Integrating Quantum Computing in Enterprises",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:g5m5HwL7SMYC",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&cstart=100&pagesize=100&citation_for_view=na0g1r8AAAAJ:g5m5HwL7SMYC",
     "authors": "SAC Kemala, WL Lee, E Yudith, AA Herlambang, S Senjaya, R Dilnutt",
     "publication": null,
     "year": 2014,
@@ -4933,7 +5125,7 @@
    },
    {
     "title": "Organisational Change Management: A Guide for Practitioners",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:5nxA0vEk-isC",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&cstart=100&pagesize=100&citation_for_view=na0g1r8AAAAJ:5nxA0vEk-isC",
     "authors": "R Dilnutt",
     "publication": null,
     "year": 2013,
@@ -4941,7 +5133,7 @@
    },
    {
     "title": "The Value of Change Management Techniques to the Records Manager",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:hqOjcs7Dif8C",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&cstart=100&pagesize=100&citation_for_view=na0g1r8AAAAJ:hqOjcs7Dif8C",
     "authors": "R Dilnutt",
     "publication": "International Journal on Knowledge, Culture and Change Management, 2012",
     "year": 2012,
@@ -4949,7 +5141,7 @@
    },
    {
     "title": "The Role of Change Management in Successful IM Solutions",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:UebtZRa9Y70C",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&cstart=100&pagesize=100&citation_for_view=na0g1r8AAAAJ:UebtZRa9Y70C",
     "authors": "R Dilnutt",
     "publication": "International Journal on Knowledge, Culture and Change Management, 2011",
     "year": 2011,
@@ -4957,7 +5149,7 @@
    },
    {
     "title": "Influencing Skills for Records Managers: An Exploration of the Opportunity to Engage with Business",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:Se3iqnhoufwC",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&cstart=100&pagesize=100&citation_for_view=na0g1r8AAAAJ:Se3iqnhoufwC",
     "authors": "R Dilnutt",
     "publication": "International Journal on Knowledge, Culture and Change Management, 2011",
     "year": 2011,
@@ -4965,7 +5157,7 @@
    },
    {
     "title": "JOURNAL ofKNOWLEDGE, CULTURE",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:Tiz5es2fbqcC",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&cstart=100&pagesize=100&citation_for_view=na0g1r8AAAAJ:Tiz5es2fbqcC",
     "authors": "R Dilnutt",
     "publication": null,
     "year": 2009,
@@ -5038,14 +5230,14 @@
   ]
  },
  "nzQ2zqgAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Zoey Ziyi LI",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 95,
-      "since_2021": 95
+      "all": 96,
+      "since_2021": 96
      }
     },
     {
@@ -5080,7 +5272,7 @@
     },
     {
      "year": 2026,
-     "citations": 31
+     "citations": 32
     }
    ]
   },
@@ -5091,7 +5283,7 @@
     "authors": "ZZ Li, KL Joseph, J Yu, D Gasevic",
     "publication": "2022 IEEE International Conference on Blockchain (Blockchain), 79-86, 2022",
     "year": 2022,
-    "cites": 42
+    "cites": 43
    },
    {
     "title": "Enhancing blockchain adoption through tailored software engineering: An industrial-grounded study in education credentialing",
@@ -5160,7 +5352,7 @@
    {
     "title": "Blockchain-Based Data Sharing for National Statistics Offices: A Survey and Privacy Governance Evaluated with the Five Safes Framework",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nzQ2zqgAAAAJ&pagesize=100&citation_for_view=nzQ2zqgAAAAJ:WF5omc3nYNoC",
-    "authors": "I Sandyawan, F Sigmanova, ZZ Li, EA Oliveira, H Cui",
+    "authors": "S Ignatius, S Fatih, LZ Ziyi, EA Oliveira, H Cui",
     "publication": "Mathematics 14 (16), 3009, 2026",
     "year": 2026,
     "cites": 0
@@ -5200,14 +5392,14 @@
   ]
  },
  "MeTI9NYAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Arzoo Atiq",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 70,
-      "since_2021": 47
+      "all": 71,
+      "since_2021": 48
      }
     },
     {
@@ -5364,6 +5556,14 @@
     "cites": 2
    },
    {
+    "title": "AI Enhanced My Critical Thinking",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MeTI9NYAAAAJ&pagesize=100&citation_for_view=MeTI9NYAAAAJ:4TOpqqG69KYC",
+    "authors": "WWY Chow, S Peng, A Atiq, V Truong, M Guo",
+    "publication": "Auckland University of Technology (AUT) Library, 2026",
+    "year": 2026,
+    "cites": 1
+   },
+   {
     "title": "Parsons Problems for Professional Learners",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MeTI9NYAAAAJ&pagesize=100&citation_for_view=MeTI9NYAAAAJ:LkGwnXOMwfcC",
     "authors": "GVF Chee, A Atiq, A Zable, J Burridge, S Nawaz",
@@ -5382,7 +5582,7 @@
    {
     "title": "Holographic Technologies in Education: A Literature Review of Technologies, Pedagogical Applications, Challenges, and Future Directions",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MeTI9NYAAAAJ&pagesize=100&citation_for_view=MeTI9NYAAAAJ:_kc_bZDykSQC",
-    "authors": "M Nadeem, JMH Barakat, A Atiq, MH Saleem",
+    "authors": "N Muhammad, A Arzoo, SM Hammad",
     "publication": "Multimodal Technologies and Interaction 10 (11), 118, 2026",
     "year": 2026,
     "cites": 0
@@ -5404,10 +5604,18 @@
     "cites": 0
    },
    {
-    "title": "AI Enhanced My Critical Thinking",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MeTI9NYAAAAJ&pagesize=100&citation_for_view=MeTI9NYAAAAJ:4TOpqqG69KYC",
-    "authors": "WWY Chow, S Peng, A Atiq, V Truong, M Guo",
-    "publication": "Auckland University of Technology (AUT) Library, 2026",
+    "title": "“AI Enhanced My Critical Thinking”: Investigating the Paradox of Student Perceptions and Cognitive Offloading in GenAI Use",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MeTI9NYAAAAJ&pagesize=100&citation_for_view=MeTI9NYAAAAJ:qxL8FJ1GzNcC",
+    "authors": "S Peng, WWY Chow, V Truong, A Atiq, A Chester, ZZ Li",
+    "publication": "Higher Education Research Association, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "Protecting Autonomy and Competence: Learner Identity and the Struggle between Cognitive Offloading and Effective Practice with GenAI",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MeTI9NYAAAAJ&pagesize=100&citation_for_view=MeTI9NYAAAAJ:M3ejUd6NZC8C",
+    "authors": "V Truong, W Chow, A Chester, S Peng, Z Li, A Atiq, EJ Holden",
+    "publication": "Auckland University of Technology, 2026",
     "year": 2026,
     "cites": 0
    },
@@ -5542,7 +5750,7 @@
   ]
  },
  "eRC3nwMAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Andrew Chester",
   "cited_by": {
    "table": [
@@ -5640,14 +5848,14 @@
   ]
  },
  "Vopds8IAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Hasti Samadi",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 10,
-      "since_2021": 10
+      "all": 12,
+      "since_2021": 12
      }
     },
     {
@@ -5670,7 +5878,7 @@
     },
     {
      "year": 2026,
-     "citations": 8
+     "citations": 10
     }
    ]
   },
@@ -5689,7 +5897,7 @@
     "authors": "H Samadi, GVF Chee",
     "publication": "ASCILITE Publications, 529-533, 2024",
     "year": 2024,
-    "cites": 4
+    "cites": 5
    },
    {
     "title": "Interactive oral assessments: Combating ghostwriting in large-scale technical subjects",
@@ -5697,7 +5905,15 @@
     "authors": "H Samadi, GVF Chee",
     "publication": "36th Australasian Association for Engineering Education Annual Conference …, 2025",
     "year": 2025,
-    "cites": 1
+    "cites": 2
+   },
+   {
+    "title": "Making IOAs work at scale: An evidence-based framework from six semesters of implementation",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Vopds8IAAAAJ&pagesize=100&citation_for_view=Vopds8IAAAAJ:UeHWp8X0CEIC",
+    "authors": "H Samadi, GVF Chee",
+    "publication": "ASCILITE Publications, 2026",
+    "year": 2026,
+    "cites": 0
    },
    {
     "title": "Revisiting Academic Source Selection: Habit, Dependency, and Cognitive Effort in the Age of GenAI.",
@@ -5718,14 +5934,14 @@
   ]
  },
  "bGj7c6UAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Jean Lee",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 625,
-      "since_2021": 624
+      "all": 647,
+      "since_2021": 646
      }
     },
     {
@@ -5748,7 +5964,7 @@
     },
     {
      "year": 2023,
-     "citations": 21
+     "citations": 22
     },
     {
      "year": 2024,
@@ -5756,11 +5972,11 @@
     },
     {
      "year": 2025,
-     "citations": 252
+     "citations": 254
     },
     {
      "year": 2026,
-     "citations": 260
+     "citations": 277
     }
    ]
   },
@@ -5771,7 +5987,7 @@
     "authors": "J Lee, N Stevens, SC Han, M Song",
     "publication": "Neural Computing & Applications (NCAA), 2024",
     "year": 2024,
-    "cites": 357
+    "cites": 369
    },
    {
     "title": "Deep learning based visually rich document content understanding: A survey",
@@ -5779,7 +5995,7 @@
     "authors": "Y Ding, SC Han, J Lee, E Hovy",
     "publication": "Artificial Intelligence Review 59 (4), 114, 2026",
     "year": 2026,
-    "cites": 68
+    "cites": 70
    },
    {
     "title": "K-MHaS: A Multi-label Hate Speech Detection Dataset in Korean Online News Comment",
@@ -5787,7 +6003,7 @@
     "authors": "J Lee, T Lim, H Lee, B Jo, Y Kim, H Yoon, SC Han",
     "publication": "COLING (International Conference on Computational Linguistics), 2022",
     "year": 2022,
-    "cites": 62
+    "cites": 67
    },
    {
     "title": "CONDA: a CONtextual Dual-Annotated dataset for in-game toxicity understanding and detection",
@@ -5795,7 +6011,7 @@
     "authors": "H Weld, G Huang, J Lee, T Zhang, K Wang, X Guo, S Long, J Poon, ...",
     "publication": "ACL-IJCNLP Findings, 2021",
     "year": 2021,
-    "cites": 53
+    "cites": 55
    },
    {
     "title": "StockEmotions: Discover Investor Emotions for Financial Sentiment Analysis and Multivariate Time Series",
@@ -5803,7 +6019,7 @@
     "authors": "J Lee, HL Youn, J Poon, SC Han",
     "publication": "AAAI Bridge (AI for Financial Services), 2023",
     "year": 2023,
-    "cites": 46
+    "cites": 47
    },
    {
     "title": "M3-VRD: Multimodal Multi-task Multi-teacher Visually-Rich Form Document Understanding",
@@ -5848,25 +6064,25 @@
   ]
  },
  "N056eT4AAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Leon Sterling",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 9834,
-      "since_2021": 1222
+      "all": 9873,
+      "since_2021": 1235
      }
     },
     {
      "h_index": {
       "all": 43,
-      "since_2021": 17
+      "since_2021": 18
      }
     },
     {
      "i10_index": {
-      "all": 131,
+      "all": 132,
       "since_2021": 32
      }
     }
@@ -5874,7 +6090,7 @@
    "graph": [
     {
      "year": 1987,
-     "citations": 63
+     "citations": 64
     },
     {
      "year": 1988,
@@ -5882,7 +6098,7 @@
     },
     {
      "year": 1989,
-     "citations": 199
+     "citations": 200
     },
     {
      "year": 1990,
@@ -5894,7 +6110,7 @@
     },
     {
      "year": 1992,
-     "citations": 256
+     "citations": 271
     },
     {
      "year": 1993,
@@ -5902,7 +6118,7 @@
     },
     {
      "year": 1994,
-     "citations": 262
+     "citations": 263
     },
     {
      "year": 1995,
@@ -5910,7 +6126,7 @@
     },
     {
      "year": 1996,
-     "citations": 202
+     "citations": 201
     },
     {
      "year": 1997,
@@ -5926,11 +6142,11 @@
     },
     {
      "year": 2000,
-     "citations": 186
+     "citations": 187
     },
     {
      "year": 2001,
-     "citations": 204
+     "citations": 203
     },
     {
      "year": 2002,
@@ -5938,7 +6154,7 @@
     },
     {
      "year": 2003,
-     "citations": 231
+     "citations": 230
     },
     {
      "year": 2004,
@@ -5958,11 +6174,11 @@
     },
     {
      "year": 2008,
-     "citations": 259
+     "citations": 261
     },
     {
      "year": 2009,
-     "citations": 318
+     "citations": 320
     },
     {
      "year": 2010,
@@ -5982,7 +6198,7 @@
     },
     {
      "year": 2014,
-     "citations": 285
+     "citations": 284
     },
     {
      "year": 2015,
@@ -5998,11 +6214,11 @@
     },
     {
      "year": 2018,
-     "citations": 309
+     "citations": 310
     },
     {
      "year": 2019,
-     "citations": 275
+     "citations": 281
     },
     {
      "year": 2020,
@@ -6010,11 +6226,11 @@
     },
     {
      "year": 2021,
-     "citations": 270
+     "citations": 272
     },
     {
      "year": 2022,
-     "citations": 251
+     "citations": 250
     },
     {
      "year": 2023,
@@ -6022,15 +6238,15 @@
     },
     {
      "year": 2024,
-     "citations": 180
+     "citations": 179
     },
     {
      "year": 2025,
-     "citations": 149
+     "citations": 150
     },
     {
      "year": 2026,
-     "citations": 151
+     "citations": 163
     }
    ]
   },
@@ -6041,7 +6257,7 @@
     "authors": "L Sterling, EY Shapiro",
     "publication": "MIT press, 1994",
     "year": 1994,
-    "cites": 3755
+    "cites": 3762
    },
    {
     "title": "The art of Prolog: advanced programming techniques",
@@ -6049,7 +6265,7 @@
     "authors": "L Sterling, EY Shapiro",
     "publication": "MIT press, 1994",
     "year": 1994,
-    "cites": 3725
+    "cites": 3732
    },
    {
     "title": "The art of agent-oriented modeling",
@@ -6057,7 +6273,7 @@
     "authors": "L Sterling, K Taveter",
     "publication": "MIT Press, 2009",
     "year": 2009,
-    "cites": 446
+    "cites": 449
    },
    {
     "title": "ROADMAP: extending the gaia methodology for complex open systems",
@@ -6065,7 +6281,7 @@
     "authors": "T Juan, A Pearce, L Sterling",
     "publication": "Proceedings of the first international joint conference on Autonomous agents …, 2002",
     "year": 2002,
-    "cites": 385
+    "cites": 386
    },
    {
     "title": "A biological perspective on autonomous agent design",
@@ -6089,7 +6305,7 @@
     "authors": "T Miller, S Pedell, AA Lopez-Lorca, A Mendoza, L Sterling, A Keirnan",
     "publication": "Journal of Systems and Software 105, 54-71, 2015",
     "year": 2015,
-    "cites": 143
+    "cites": 144
    },
    {
     "title": "Emotionally-driven models for people-oriented requirements engineering: the case study of emergency systems",
@@ -6097,7 +6313,7 @@
     "authors": "T Miller, S Pedell, A Mendoza, A Keirnan, L Sterling, AA Lopez-Lorca",
     "publication": "IEEE Transactions on Software Engineering, 2014",
     "year": 2014,
-    "cites": 143
+    "cites": 144
    },
    {
     "title": "Metainterpreters for expert system construction",
@@ -6137,7 +6353,7 @@
     "authors": "N Thomas, J Farhall, F Foley, ND Leitan, KA Villagonzalo, E Ladd, ...",
     "publication": "Frontiers in psychiatry 7, 196, 2016",
     "year": 2016,
-    "cites": 90
+    "cites": 91
    },
    {
     "title": "JUSTICE: a judicial search tool using intelligent concept extraction",
@@ -6145,7 +6361,7 @@
     "authors": "J Osborn, L Sterling",
     "publication": "Proceedings of the 7th international conference on Artificial intelligence …, 1999",
     "year": 1999,
-    "cites": 89
+    "cites": 90
    },
    {
     "title": "The ROADMAP meta-model for intelligent adaptive multi-agent systems in open environments",
@@ -6153,7 +6369,7 @@
     "authors": "T Juan, L Sterling",
     "publication": "International Workshop on Agent-Oriented Software Engineering, 53-68, 2003",
     "year": 2003,
-    "cites": 86
+    "cites": 87
    },
    {
     "title": "An artificial insect",
@@ -6185,7 +6401,7 @@
     "authors": "GJ Petot, C Marling, L Sterling",
     "publication": "Journal of the American Dietetic Association 98 (9), 1009-1014, 1998",
     "year": 1998,
-    "cites": 77
+    "cites": 78
    },
    {
     "title": "The practice of Prolog",
@@ -6194,6 +6410,14 @@
     "publication": "MIT press, 1990",
     "year": 1990,
     "cites": 75
+   },
+   {
+    "title": "Adding monotonicity to learning algorithms may impair their accuracy",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:IWHjjKOFINEC",
+    "authors": "A Ben-David, L Sterling, TD Tran",
+    "publication": "Expert Systems with Applications 36 (3), 6627-6634, 2009",
+    "year": 2009,
+    "cites": 74
    },
    {
     "title": "An agent-based approach to modelling pedestrian behaviour",
@@ -6212,12 +6436,12 @@
     "cites": 74
    },
    {
-    "title": "Adding monotonicity to learning algorithms may impair their accuracy",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:IWHjjKOFINEC",
-    "authors": "A Ben-David, L Sterling, TD Tran",
-    "publication": "Expert Systems with Applications 36 (3), 6627-6634, 2009",
+    "title": "Engineering the social: The role of shared artifacts",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:9yKSN-GCB0IC",
+    "authors": "J Paay, L Sterling, F Vetere, S Howard, A Boettcher",
+    "publication": "International Journal of Human-Computer Studies 67 (5), 437-454, 2009",
     "year": 2009,
-    "cites": 72
+    "cites": 70
    },
    {
     "title": "The Art ofProlog",
@@ -6226,14 +6450,6 @@
     "publication": "MIT Press, Cambridge, MA, 1986",
     "year": 1986,
     "cites": 70
-   },
-   {
-    "title": "Engineering the social: The role of shared artifacts",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:9yKSN-GCB0IC",
-    "authors": "J Paay, L Sterling, F Vetere, S Howard, A Boettcher",
-    "publication": "International Journal of Human-Computer Studies 67 (5), 437-454, 2009",
-    "year": 2009,
-    "cites": 69
    },
    {
     "title": "Patterns for Prolog programming",
@@ -6249,7 +6465,7 @@
     "authors": "T Miller, S Pedell, L Sterling, F Vetere, S Howard",
     "publication": "Journal of Systems and Software 85 (9), 2160-2170, 2012",
     "year": 2012,
-    "cites": 61
+    "cites": 62
    },
    {
     "title": "Applying Techniques to Skeletons.",
@@ -6321,7 +6537,7 @@
     "authors": "AA Lopez-Lorca, T Miller, S Pedell, A Mendoza, A Keirnan, L Sterling",
     "publication": "Proceedings of the 6th International Workshop on Social Software Engineering …, 2014",
     "year": 2014,
-    "cites": 49
+    "cites": 50
    },
    {
     "title": "Integer matrices and abelian groups",
@@ -6332,6 +6548,14 @@
     "cites": 47
    },
    {
+    "title": "The role of users’ emotions and associated quality goals on appropriation of systems: two case studies",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:D_sINldO8mEC",
+    "authors": "A Mendoza, T Miller, S Pedell, L Sterling",
+    "publication": "24th Australasian Conference on Information Systems, 2013",
+    "year": 2013,
+    "cites": 46
+   },
+   {
     "title": "A distributed agent approach to global transportation scheduling",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:P5F9QuxV20EC",
     "authors": "D Perugini, D Lambert, L Sterling, A Pearce",
@@ -6340,11 +6564,19 @@
     "cites": 46
    },
    {
-    "title": "The role of users’ emotions and associated quality goals on appropriation of systems: two case studies",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:D_sINldO8mEC",
-    "authors": "A Mendoza, T Miller, S Pedell, L Sterling",
-    "publication": "24th Australasian Conference on Information Systems, 2013",
-    "year": 2013,
+    "title": "Teaching Motivational Models in Agile Requirements Engineering",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:F9fV5C73w3QC",
+    "authors": "AL Lorca, R Burrows, L Sterling",
+    "publication": "2018 IEEE 8th International Workshop on Requirements Engineering Education …, 2018",
+    "year": 2018,
+    "cites": 45
+   },
+   {
+    "title": "Teaching Motivational Models in Agile Requirements Engineering",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:HeT0ZceujKMC",
+    "authors": "A Lopez Lorca, R Burrows, L Sterling",
+    "publication": "Presentation in Workshop, 2018",
+    "year": 2018,
     "cites": 45
    },
    {
@@ -6362,22 +6594,6 @@
     "publication": "IEEE, 1986",
     "year": 1986,
     "cites": 45
-   },
-   {
-    "title": "Teaching Motivational Models in Agile Requirements Engineering",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:F9fV5C73w3QC",
-    "authors": "AL Lorca, R Burrows, L Sterling",
-    "publication": "2018 IEEE 8th International Workshop on Requirements Engineering Education …, 2018",
-    "year": 2018,
-    "cites": 44
-   },
-   {
-    "title": "Teaching Motivational Models in Agile Requirements Engineering",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:HeT0ZceujKMC",
-    "authors": "A Lopez Lorca, R Burrows, L Sterling",
-    "publication": "Presentation in Workshop, 2018",
-    "year": 2018,
-    "cites": 44
    },
    {
     "title": "Solving symbolic equations with PRESS",
@@ -6468,6 +6684,14 @@
     "cites": 32
    },
    {
+    "title": "A prototype expert system for credit evaluation",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:KbBQZpvPDL4C",
+    "authors": "A Ben-David, L Sterling",
+    "publication": "IFAC Proceedings Volumes 19 (17), 121-128, 1986",
+    "year": 1986,
+    "cites": 32
+   },
+   {
     "title": "Improving goal and role oriented analysis for agent based systems",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:a0OBvERweLwC",
     "authors": "PP Kuan, S Karunasekera, L Sterling",
@@ -6481,14 +6705,6 @@
     "authors": "A Lakhotia, L Sterling",
     "publication": "New Generation Computing 6 (2-3), 211-225, 1988",
     "year": 1988,
-    "cites": 31
-   },
-   {
-    "title": "A prototype expert system for credit evaluation",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:KbBQZpvPDL4C",
-    "authors": "A Ben-David, L Sterling",
-    "publication": "IFAC Proceedings Volumes 19 (17), 121-128, 1986",
-    "year": 1986,
     "cites": 31
    },
    {
@@ -6548,14 +6764,6 @@
     "cites": 28
    },
    {
-    "title": "Semi-structured data extraction from heterogenous sources",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:Y0pCki6q_DkC",
-    "authors": "X Gao, L Sterling",
-    "publication": "Internet-based organizational memory and knowledge management, 83-102, 2000",
-    "year": 2000,
-    "cites": 28
-   },
-   {
     "title": "Autowrapper: automatic wrapper generation for multiple online services",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:TQgYirikUcIC",
     "authors": "X Gao, L Sterling",
@@ -6585,6 +6793,14 @@
     "authors": "S Pedell, F Vetere, T Miller, S Howard, L Sterling",
     "publication": "International Journal of Design 8 (2), 2014",
     "year": 2014,
+    "cites": 27
+   },
+   {
+    "title": "Semi-structured data extraction from heterogenous sources",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:Y0pCki6q_DkC",
+    "authors": "X Gao, L Sterling",
+    "publication": "Internet-based organizational memory and knowledge management, 83-102, 2000",
+    "year": 2000,
     "cites": 27
    },
    {
@@ -6788,20 +7004,20 @@
     "cites": 21
    },
    {
+    "title": "Modelling Emotional Requirements",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:EkHepimYqZsC",
+    "authors": "AA Lopez-Lorca, T Miller, S Pedell, L Sterling, MK Curumsing",
+    "publication": null,
+    "year": 2014,
+    "cites": 20
+   },
+   {
     "title": "An explanation shell for expert systems",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:-f6ydRqryjwC",
     "authors": "L Sterling, M Lalee",
     "publication": "Computational Intelligence 2 (1), 136-141, 1986",
     "year": 1986,
     "cites": 20
-   },
-   {
-    "title": "Modelling Emotional Requirements",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&pagesize=100&citation_for_view=N056eT4AAAAJ:EkHepimYqZsC",
-    "authors": "AA Lopez-Lorca, T Miller, S Pedell, L Sterling, MK Curumsing",
-    "publication": null,
-    "year": 2014,
-    "cites": 19
    },
    {
     "title": "From single static to multiple dynamic combinatorial auctions",
@@ -6964,6 +7180,14 @@
     "cites": 15
    },
    {
+    "title": "Help me help you: a human-assisted social robot in paediatric rehabilitation",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&cstart=100&pagesize=100&citation_for_view=N056eT4AAAAJ:9Nmd_mFXekcC",
+    "authors": "F Martí Carrillo, J Butchart, S Knight, A Scheinberg, L Wise, L Sterling, ...",
+    "publication": "Proceedings of the 28th Australian Conference on Computer-Human Interaction …, 2016",
+    "year": 2016,
+    "cites": 14
+   },
+   {
     "title": "Specifying roles within agent-oriented software engineering",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&cstart=100&pagesize=100&citation_for_view=N056eT4AAAAJ:u-x6o8ySG0sC",
     "authors": "K Chan, L Sterling",
@@ -6977,6 +7201,14 @@
     "authors": "X Gao, L Sterling",
     "publication": null,
     "year": 1998,
+    "cites": 14
+   },
+   {
+    "title": "Designing autonomous agents",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&cstart=100&pagesize=100&citation_for_view=N056eT4AAAAJ:bKqednn6t2AC",
+    "authors": "RD Beer, JC Hillel, LS Sterling, AP Maes",
+    "publication": null,
+    "year": 1991,
     "cites": 14
    },
    {
@@ -6994,14 +7226,6 @@
     "publication": "Edinburgh University, 1981",
     "year": 1981,
     "cites": 14
-   },
-   {
-    "title": "Help me help you: a human-assisted social robot in paediatric rehabilitation",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&cstart=100&pagesize=100&citation_for_view=N056eT4AAAAJ:9Nmd_mFXekcC",
-    "authors": "F Martí Carrillo, J Butchart, S Knight, A Scheinberg, L Wise, L Sterling, ...",
-    "publication": "Proceedings of the 28th Australian Conference on Computer-Human Interaction …, 2016",
-    "year": 2016,
-    "cites": 13
    },
    {
     "title": "Viewpoint Modelling with Emotions: A Case Study",
@@ -7629,7 +7853,7 @@
    },
    {
     "title": "Constructing provably correct logic programs",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&cstart=100&pagesize=100&citation_for_view=N056eT4AAAAJ:_Qo2XoVZTnwC",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&cstart=200&pagesize=100&citation_for_view=N056eT4AAAAJ:_Qo2XoVZTnwC",
     "authors": "A Jain, M Kirschenbaum, LS Sterling",
     "publication": "Technical Report CES-94-04, Department of Computer Engineering and Science …, 1994",
     "year": 1994,
@@ -8420,14 +8644,6 @@
     "cites": 0
    },
    {
-    "title": "Designing autonomous agents",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&cstart=200&pagesize=100&citation_for_view=N056eT4AAAAJ:bKqednn6t2AC",
-    "authors": "RD Beer, JC Hillel, LS Sterling, AP Maes",
-    "publication": null,
-    "year": 1991,
-    "cites": 0
-   },
-   {
     "title": "LOGIC PROGRAMMING APPLICATIONS-INTRODUCTION",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=N056eT4AAAAJ&cstart=200&pagesize=100&citation_for_view=N056eT4AAAAJ:LhH-TYMQEocC",
     "authors": "L STERLING",
@@ -8686,20 +8902,20 @@
   ]
  },
  "mzlZXAMAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Madeleine Antonellos",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 28,
-      "since_2021": 25
+      "all": 31,
+      "since_2021": 28
      }
     },
     {
      "h_index": {
       "all": 2,
-      "since_2021": 1
+      "since_2021": 2
      }
     },
     {
@@ -8736,7 +8952,7 @@
     },
     {
      "year": 2026,
-     "citations": 6
+     "citations": 8
     }
    ]
   },
@@ -8748,6 +8964,14 @@
     "publication": "Proceedings of DiGRA 2020 conference: play everywhere, 2020",
     "year": 2020,
     "cites": 25
+   },
+   {
+    "title": "Clarifying Anthropomorphism for Robots and AI: A Critical Review",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mzlZXAMAAAAJ&pagesize=100&citation_for_view=mzlZXAMAAAAJ:0EnyYjriUFMC",
+    "authors": "S Coghlan, M Antonellos",
+    "publication": "International Journal of Social Robotics 18 (6), 80, 2026",
+    "year": 2026,
+    "cites": 3
    },
    {
     "title": "The Age of Icons: Digitising the Self in Profile Images",
@@ -8764,14 +8988,6 @@
     "publication": "The University of Melbourne, 2025",
     "year": 2025,
     "cites": 1
-   },
-   {
-    "title": "Clarifying Anthropomorphism for Robots and AI: A Critical Review",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mzlZXAMAAAAJ&pagesize=100&citation_for_view=mzlZXAMAAAAJ:0EnyYjriUFMC",
-    "authors": "S Coghlan, M Antonellos",
-    "publication": "International Journal of Social Robotics 18 (6), 80, 2026",
-    "year": 2026,
-    "cites": 0
    },
    {
     "title": "Emotional Power and Communicating about Climate Change: Engaging Urban People with Bushfire",
@@ -8856,13 +9072,13 @@
   ]
  },
  "uBPNL1gAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Rajesh Chittor Sundaram",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 20,
+      "all": 21,
       "since_2021": 20
      }
     },
@@ -8880,6 +9096,10 @@
     }
    ],
    "graph": [
+    {
+     "year": 2020,
+     "citations": 1
+    },
     {
      "year": 2021,
      "citations": 1
@@ -8921,7 +9141,7 @@
     "authors": "R Chittor Sundaram, E Naghizade, R Borovica‐Gajic, M Tomko",
     "publication": "Transactions in GIS 24 (4), 1001-1032, 2020",
     "year": 2020,
-    "cites": 8
+    "cites": 9
    },
    {
     "title": "Fostering empathy in computing education: Insights from IEEE CS 2023 and a tertiary software management course",
@@ -8950,14 +9170,14 @@
   ]
  },
  "lJCKz7IAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Sophie Freeman",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 144,
-      "since_2021": 144
+      "all": 148,
+      "since_2021": 148
      }
     },
     {
@@ -8988,11 +9208,11 @@
     },
     {
      "year": 2025,
-     "citations": 28
+     "citations": 27
     },
     {
      "year": 2026,
-     "citations": 47
+     "citations": 51
     }
    ]
   },
@@ -9003,7 +9223,7 @@
     "authors": "S Freeman, M Gibbs, B Nansen",
     "publication": "First Monday, 2022",
     "year": 2022,
-    "cites": 81
+    "cites": 84
    },
    {
     "title": "Personalised but impersonal: Listeners' experiences of algorithmic curation on music streaming services",
@@ -9011,7 +9231,7 @@
     "authors": "S Freeman, M Gibbs, B Nansen",
     "publication": "Proceedings of the 2023 CHI conference on human factors in computing systems …, 2023",
     "year": 2023,
-    "cites": 33
+    "cites": 34
    },
    {
     "title": "The SMeFT decks: a card-based ideation tool for designing hybrid digital boardgames for distanced play",
@@ -9064,14 +9284,14 @@
   ]
  },
  "TVzqs2YAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Tawfiq Islam",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 449,
-      "since_2021": 419
+      "all": 451,
+      "since_2021": 421
      }
     },
     {
@@ -9110,7 +9330,7 @@
     },
     {
      "year": 2023,
-     "citations": 51
+     "citations": 50
     },
     {
      "year": 2024,
@@ -9122,7 +9342,7 @@
     },
     {
      "year": 2026,
-     "citations": 103
+     "citations": 106
     }
    ]
   },
@@ -9133,7 +9353,7 @@
     "authors": "MT Islam, S Karunasekera, R Buyya",
     "publication": "IEEE Transactions on Parallel and Distributed Systems 33 (7), 1695-1710, 2021",
     "year": 2021,
-    "cites": 159
+    "cites": 160
    },
    {
     "title": "Cost-efficient dynamic scheduling of big data applications in apache spark on cloud",
@@ -9157,7 +9377,7 @@
     "authors": "MT Islam, S Karunasekera, R Buyya",
     "publication": "13th IEEE International Conference on eScience, 2017",
     "year": 2017,
-    "cites": 57
+    "cites": 58
    },
    {
     "title": "An Intent-based Framework for Vehicular Edge Computing",
@@ -9173,7 +9393,7 @@
     "authors": "M Chen, MT Islam, MR Read, R Buyya",
     "publication": "IEEE Transactions on Parallel and Distributed Systems 37 (1), 76-89, 2025",
     "year": 2025,
-    "cites": 13
+    "cites": 14
    },
    {
     "title": "Resource management and scheduling for big data applications in cloud computing environments",
@@ -9181,7 +9401,7 @@
     "authors": "MT Islam, R Buyya",
     "publication": "Handbook of research on cloud computing and Big data applications in IoT, 1-23, 2019",
     "year": 2019,
-    "cites": 9
+    "cites": 8
    },
    {
     "title": "REACH: Reinforcement Learning for Adaptive Microservice Rescheduling in the Cloud–Edge Continuum",
@@ -9330,14 +9550,14 @@
   ]
  },
  "6DTOhAEAAAAJ": {
-  "fetched_at": "2026-11-26T03:00:31+00:00",
+  "fetched_at": "2026-12-14T04:08:36+00:00",
   "name": "Philip Dart",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 1261,
-      "since_2021": 91
+      "all": 1266,
+      "since_2021": 93
      }
     },
     {
@@ -9444,7 +9664,7 @@
     },
     {
      "year": 2011,
-     "citations": 39
+     "citations": 40
     },
     {
      "year": 2012,
@@ -9456,7 +9676,7 @@
     },
     {
      "year": 2014,
-     "citations": 41
+     "citations": 42
     },
     {
      "year": 2015,
@@ -9480,7 +9700,7 @@
     },
     {
      "year": 2020,
-     "citations": 23
+     "citations": 24
     },
     {
      "year": 2021,
@@ -9504,7 +9724,7 @@
     },
     {
      "year": 2026,
-     "citations": 15
+     "citations": 17
     }
    ]
   },
@@ -9515,7 +9735,7 @@
     "authors": "J Zobel, P Dart",
     "publication": "Proceedings of the 19th annual international ACM SIGIR conference on …, 1996",
     "year": 1996,
-    "cites": 407
+    "cites": 411
    },
    {
     "title": "Finding approximate matches in large lexicons",
@@ -9523,7 +9743,7 @@
     "authors": "J Zobel, P Dart",
     "publication": "Software: Practice and Experience 25 (3), 331-345, 1995",
     "year": 1995,
-    "cites": 236
+    "cites": 237
    },
    {
     "title": "A Regular Type Language for Logic Programs.",
