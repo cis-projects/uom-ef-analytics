@@ -1,13 +1,13 @@
 {
  "WxcwAEIAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Eduardo Oliveira",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 971,
-      "since_2021": 744
+      "all": 975,
+      "since_2021": 749
      }
     },
     {
@@ -94,7 +94,7 @@
     },
     {
      "year": 2026,
-     "citations": 317
+     "citations": 320
     }
    ]
   },
@@ -145,7 +145,7 @@
     "authors": "LVDE Vogelsmeier, E Oliveira, K Misiejuk, S López-Pernas, M Saqr",
     "publication": "Computers in Human Behavior, 108769, 2025",
     "year": 2025,
-    "cites": 30
+    "cites": 32
    },
    {
     "title": "AI, Explainable AI and Evaluative AI: Informed Data-Driven Decision-Making in Education",
@@ -161,7 +161,7 @@
     "authors": "PG de Barba, EA Oliveira, N English",
     "publication": "Educational technology research and development 73 (5), 3223-3245, 2025",
     "year": 2025,
-    "cites": 25
+    "cites": 26
    },
    {
     "title": "Learning with style: Improving student code-style through better automated feedback",
@@ -468,6 +468,14 @@
     "cites": 4
    },
    {
+    "title": "Comparing human and LLM ordered coding of qualitative data: How coding differences cascade through temporal analysis",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:8xutWZnSdmoC",
+    "authors": "K Misiejuk, S López-Pernas, EA Oliveira, B Eagan, M Saqr",
+    "publication": "Computers and Education: Artificial Intelligence, 100649, 2026",
+    "year": 2026,
+    "cites": 3
+   },
+   {
     "title": "Modeling the Dynamics and Impact of Human-AI Interactions with Attention Transition Network Analysis",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:ODE9OILHJdcC",
     "authors": "S López-Pernas, S Tikka, K Misiejuk, E Oliveira, M Saqr",
@@ -514,14 +522,6 @@
     "publication": "2009 IEEE International Conference on Intelligent Computing and Intelligent …, 2009",
     "year": 2009,
     "cites": 3
-   },
-   {
-    "title": "Comparing human and LLM ordered coding of qualitative data: How coding differences cascade through temporal analysis",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:8xutWZnSdmoC",
-    "authors": "K Misiejuk, S López-Pernas, EA Oliveira, B Eagan, M Saqr",
-    "publication": "Computers and Education: Artificial Intelligence, 100649, 2026",
-    "year": 2026,
-    "cites": 2
    },
    {
     "title": "Profiling Writing Skills at Scale: A Hybrid Stylometry-LLM Pipeline for Formative Feedback",
@@ -662,7 +662,7 @@
    {
     "title": "Blockchain-Based Data Sharing for National Statistics Offices: A Survey and Privacy Governance Evaluated with the Five Safes Framework",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WxcwAEIAAAAJ&pagesize=100&citation_for_view=WxcwAEIAAAAJ:u-coK7KVo8oC",
-    "authors": "S Ignatius, S Fatih, LZ Ziyi, EA Oliveira, H Cui",
+    "authors": "I Sandyawan, F Sigmanova, ZZ Li, EA Oliveira, H Cui",
     "publication": "Mathematics 14 (16), 3009, 2026",
     "year": 2026,
     "cites": 0
@@ -830,14 +830,14 @@
   ]
  },
  "oo8jF60AAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Andrew Valentine",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 610,
-      "since_2021": 530
+      "all": 613,
+      "since_2021": 532
      }
     },
     {
@@ -872,7 +872,7 @@
     },
     {
      "year": 2020,
-     "citations": 24
+     "citations": 25
     },
     {
      "year": 2021,
@@ -880,7 +880,7 @@
     },
     {
      "year": 2022,
-     "citations": 61
+     "citations": 62
     },
     {
      "year": 2023,
@@ -892,11 +892,11 @@
     },
     {
      "year": 2025,
-     "citations": 114
+     "citations": 113
     },
     {
      "year": 2026,
-     "citations": 100
+     "citations": 102
     }
    ]
   },
@@ -907,7 +907,7 @@
     "authors": "JA di Lanzo, A Valentine, F Sohel, AYT Yapp, KC Muparadzi, ...",
     "publication": "Computer Applications in Engineering Education 28 (3), 748-763, 2020",
     "year": 2020,
-    "cites": 197
+    "cites": 199
    },
    {
     "title": "Creativity in electrical engineering degree programs: Where is the content?",
@@ -923,7 +923,7 @@
     "authors": "A Valentine, I Belski, M Hamilton",
     "publication": "European Journal of Engineering Education 42 (6), 1309-1329, 2017",
     "year": 2017,
-    "cites": 43
+    "cites": 44
    },
    {
     "title": "Building students’ nascent understanding of ethics in engineering practice",
@@ -1286,6 +1286,22 @@
     "cites": 1
    },
    {
+    "title": "What are we doing to assure learning? Piloting a tool to probe Australian engineering handbooks and outlines",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:ldfaerwXgEUC",
+    "authors": "J Burridge, M Lim, G Bournival, W Chow, SA Rios, B Suleiman, ...",
+    "publication": "37th Annual Conference of the Australasian Association for Engineering …, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
+    "title": "Employment outcomes of Chinese and other international engineering graduates in the Australian labour market: What can census data tell us?",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:70eg2SAEIzsC",
+    "authors": "Y Xie, A Valentine, S Rios, S Male",
+    "publication": "37th Annual Conference of the Australasian Association for Engineering …, 2026",
+    "year": 2026,
+    "cites": 0
+   },
+   {
     "title": "How do AI Practitioners Make Ethical Decisions? Supporting Research with a Unified Framework",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:J_g5lzvAfSwC",
     "authors": "LS Camargo, S Rosenstock, A Valentine, S Male",
@@ -1414,6 +1430,14 @@
     "cites": 0
    },
    {
+    "title": "Uncovering student use of generative AI in a case study assignment: A topic modelling study of self-regulated learning practices",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:2P1L_qKh6hAC",
+    "authors": "RC Sundaram, A Valentine, J Elmasry",
+    "publication": "37th Annual Conference of the Australasian Association for Engineering …, 0",
+    "year": null,
+    "cites": 0
+   },
+   {
     "title": "Research profiles of Australian computing education",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oo8jF60AAAAJ&pagesize=100&citation_for_view=oo8jF60AAAAJ:M3NEmzRMIkIC",
     "authors": "A Valentine, EA Oliveira, B Williams",
@@ -1424,14 +1448,14 @@
   ]
  },
  "zo2pj7cAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Winn Chow",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 97,
-      "since_2021": 92
+      "all": 98,
+      "since_2021": 93
      }
     },
     {
@@ -1482,11 +1506,11 @@
     },
     {
      "year": 2025,
-     "citations": 29
+     "citations": 28
     },
     {
      "year": 2026,
-     "citations": 32
+     "citations": 33
     }
    ]
   },
@@ -1505,7 +1529,7 @@
     "authors": "W Chow",
     "publication": "2021 IEEE International Conference on Engineering, Technology & Education …, 2021",
     "year": 2021,
-    "cites": 17
+    "cites": 18
    },
    {
     "title": "Exploring the Role of AI in UX Research: Challenges, Opportunities, and Educational Implications",
@@ -1790,14 +1814,14 @@
   ]
  },
  "p53m_jIAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Geela Venise Fabic Chee",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 140,
-      "since_2021": 90
+      "all": 141,
+      "since_2021": 91
      }
     },
     {
@@ -1840,7 +1864,7 @@
     },
     {
      "year": 2022,
-     "citations": 15
+     "citations": 16
     },
     {
      "year": 2023,
@@ -1852,11 +1876,11 @@
     },
     {
      "year": 2025,
-     "citations": 14
+     "citations": 13
     },
     {
      "year": 2026,
-     "citations": 19
+     "citations": 20
     }
    ]
   },
@@ -1891,7 +1915,7 @@
     "authors": "GVF Fabic, A Mitrovic, K Neshatian",
     "publication": "Research and practice in technology enhanced learning 13 (1), 23, 2018",
     "year": 2018,
-    "cites": 11
+    "cites": 12
    },
    {
     "title": "Investigating Strategies used by Novice and Expert Users to Solve Parsons Problems in a Mobile Python Tutor",
@@ -2000,14 +2024,14 @@
   ]
  },
  "Mi79FfQAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "A/Prof Antonette Mendoza",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 1932,
-      "since_2021": 1482
+      "all": 1934,
+      "since_2021": 1483
      }
     },
     {
@@ -2086,11 +2110,11 @@
     },
     {
      "year": 2025,
-     "citations": 281
+     "citations": 280
     },
     {
      "year": 2026,
-     "citations": 244
+     "citations": 246
     }
    ]
   },
@@ -2101,7 +2125,7 @@
     "authors": "F Cataldo, S Chang, A Mendoza, G Buchanan",
     "publication": "JMIR mental health 8 (2), e19004, 2021",
     "year": 2021,
-    "cites": 172
+    "cites": 173
    },
    {
     "title": "The role of users’ emotions and associated quality goals on appropriation of systems: two case studies",
@@ -2125,7 +2149,7 @@
     "authors": "M Adamovic, P Gahan, J Olsen, A Gulyas, D Shallcross, A Mendoza",
     "publication": "The international journal of human resource management 33 (17), 3492-3525, 2022",
     "year": 2022,
-    "cites": 150
+    "cites": 151
    },
    {
     "title": "Emotion-led modelling for people-oriented requirements engineering: the case study of emergency systems",
@@ -2787,7 +2811,7 @@
     "title": "Governing Generative AI in Higher Education: Insights from a National ACPHIS Study",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Mi79FfQAAAAJ&pagesize=100&citation_for_view=Mi79FfQAAAAJ:fQNAKQ3IYiAC",
     "authors": "L Alam, L Nguyen, D Bunker, B Hyland-wood, E Fielt, M Marrone, J Chen, ...",
-    "publication": "The Higher Education Research and Development Society of Australasia (HERDSA …, 2026",
+    "publication": "Deakin University, 2026",
     "year": 2026,
     "cites": 0
    },
@@ -2978,7 +3002,7 @@
   ]
  },
  "s4NGl1EAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Stella Peng",
   "cited_by": {
    "table": [
@@ -3008,7 +3032,7 @@
     },
     {
      "year": 2022,
-     "citations": 7
+     "citations": 9
     },
     {
      "year": 2023,
@@ -3016,7 +3040,7 @@
     },
     {
      "year": 2024,
-     "citations": 10
+     "citations": 8
     },
     {
      "year": 2025,
@@ -3208,14 +3232,14 @@
   ]
  },
  "rgJhCE4AAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Vi Truong",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 351,
-      "since_2021": 336
+      "all": 353,
+      "since_2021": 338
      }
     },
     {
@@ -3258,7 +3282,7 @@
     },
     {
      "year": 2023,
-     "citations": 86
+     "citations": 87
     },
     {
      "year": 2024,
@@ -3270,7 +3294,7 @@
     },
     {
      "year": 2026,
-     "citations": 50
+     "citations": 51
     }
    ]
   },
@@ -3281,7 +3305,7 @@
     "authors": "CM Stracke, B Daniel, SH Gema, B Aras, CS Ramesh, SC Cécile, ...",
     "publication": "Sustainability 14 (3), 2022",
     "year": 2022,
-    "cites": 118
+    "cites": 119
    },
    {
     "title": "Impact of COVID-19 on Formal Education: An International Review of Practices and Potentials of Open Education at a Distance",
@@ -3305,7 +3329,7 @@
     "authors": "V Truong, T Denison, CM Stracke",
     "publication": "International review of research in open and distributed learning 22 (4 …, 2021",
     "year": 2021,
-    "cites": 30
+    "cites": 31
    },
    {
     "title": "Intelligent non-invasive vital signs estimation from image analysis",
@@ -3486,14 +3510,14 @@
   ]
  },
  "S4VbbVEAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Tanya Linden",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 621,
-      "since_2021": 479
+      "all": 622,
+      "since_2021": 480
      }
     },
     {
@@ -3616,11 +3640,11 @@
     },
     {
      "year": 2025,
-     "citations": 130
+     "citations": 128
     },
     {
      "year": 2026,
-     "citations": 145
+     "citations": 148
     }
    ]
   },
@@ -3687,7 +3711,7 @@
     "authors": "S Nawaz, J Bhowmik, T Linden, M Mitchell",
     "publication": "Heliyon 10 (2), 2024",
     "year": 2024,
-    "cites": 28
+    "cites": 29
    },
    {
     "title": "Learning systems design with UML and patterns",
@@ -4196,14 +4220,14 @@
   ]
  },
  "na0g1r8AAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Rod Dilnutt",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 596,
-      "since_2021": 455
+      "all": 597,
+      "since_2021": 456
      }
     },
     {
@@ -4310,7 +4334,7 @@
     },
     {
      "year": 2026,
-     "citations": 103
+     "citations": 104
     }
    ]
   },
@@ -4366,10 +4390,10 @@
    {
     "title": "Enterprise Architecture Practice Under a Magnifying Glass: Linking Artifacts, Activities, Benefits and Blockers",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:QIV2ME_5wuYC",
-    "authors": "S Kotusev, K S., R Dilnutt, G Shanks",
+    "authors": "S Kotusev, S Kurnia, R Dilnutt, G Shanks",
     "publication": "Communications of the Association for Information Systems, 2021",
     "year": 2021,
-    "cites": 39
+    "cites": 40
    },
    {
     "title": "Enterprise content management: Supporting knowledge management capability",
@@ -4690,6 +4714,14 @@
     "publication": "International Conference for Systemics, Cybernetics and Informatics 7 (5), 2009",
     "year": 2009,
     "cites": 1
+   },
+   {
+    "title": "Integrating Peer Learning and Peer Assessment across a Postgraduate Information Systems Subject: Insights from Practice",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:4fKUyHm3Qg0C",
+    "authors": "L Meratian Esfahani, A Arbab Jolfaeia, R Dilnutt, ABM Nayeem, ...",
+    "publication": "The 37th Australasian Association for Engineering Education Annual Conference, 2026",
+    "year": 2026,
+    "cites": 0
    },
    {
     "title": "The influence of DevOps practices on enterprise architecture governance and agility in large organisations’",
@@ -5109,7 +5141,7 @@
    },
    {
     "title": "Digital Inclusion: Moving from chalk & talk to e-Education",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&pagesize=100&citation_for_view=na0g1r8AAAAJ:0EnyYjriUFMC",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=na0g1r8AAAAJ&cstart=100&pagesize=100&citation_for_view=na0g1r8AAAAJ:0EnyYjriUFMC",
     "authors": "R Dilnutt",
     "publication": "International Journal on Diversity in Organisations, Communities and Nations, 2018",
     "year": 2018,
@@ -5230,14 +5262,14 @@
   ]
  },
  "nzQ2zqgAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Zoey Ziyi LI",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 96,
-      "since_2021": 96
+      "all": 97,
+      "since_2021": 97
      }
     },
     {
@@ -5272,7 +5304,7 @@
     },
     {
      "year": 2026,
-     "citations": 32
+     "citations": 33
     }
    ]
   },
@@ -5294,18 +5326,18 @@
     "cites": 20
    },
    {
-    "title": "Blockchain for smart logistics: Enhancing identity security, bidding transparency and goods tracking",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nzQ2zqgAAAAJ&pagesize=100&citation_for_view=nzQ2zqgAAAAJ:zYLM7Y9cAGgC",
-    "authors": "ZZ Li, J Zhao, H Cui, EX Zheng, X Ma, DYW Liu, MH Au",
-    "publication": "Proceedings of the 6th ACM International Symposium on Blockchain and Secure …, 2024",
-    "year": 2024,
-    "cites": 8
-   },
-   {
     "title": "A Blockchain-Based Digital Identity Management System via Decentralized Anonymous Credentials",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nzQ2zqgAAAAJ&pagesize=100&citation_for_view=nzQ2zqgAAAAJ:qjMakFHDy7sC",
     "authors": "H Cui, M Whitty, A Miyaji, ZZ Li",
     "publication": null,
+    "year": 2024,
+    "cites": 9
+   },
+   {
+    "title": "Blockchain for smart logistics: Enhancing identity security, bidding transparency and goods tracking",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nzQ2zqgAAAAJ&pagesize=100&citation_for_view=nzQ2zqgAAAAJ:zYLM7Y9cAGgC",
+    "authors": "ZZ Li, J Zhao, H Cui, EX Zheng, X Ma, DYW Liu, MH Au",
+    "publication": "Proceedings of the 6th ACM International Symposium on Blockchain and Secure …, 2024",
     "year": 2024,
     "cites": 8
    },
@@ -5352,7 +5384,7 @@
    {
     "title": "Blockchain-Based Data Sharing for National Statistics Offices: A Survey and Privacy Governance Evaluated with the Five Safes Framework",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nzQ2zqgAAAAJ&pagesize=100&citation_for_view=nzQ2zqgAAAAJ:WF5omc3nYNoC",
-    "authors": "S Ignatius, S Fatih, LZ Ziyi, EA Oliveira, H Cui",
+    "authors": "I Sandyawan, F Sigmanova, ZZ Li, EA Oliveira, H Cui",
     "publication": "Mathematics 14 (16), 3009, 2026",
     "year": 2026,
     "cites": 0
@@ -5392,7 +5424,7 @@
   ]
  },
  "MeTI9NYAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Arzoo Atiq",
   "cited_by": {
    "table": [
@@ -5750,7 +5782,7 @@
   ]
  },
  "eRC3nwMAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Andrew Chester",
   "cited_by": {
    "table": [
@@ -5848,7 +5880,7 @@
   ]
  },
  "Vopds8IAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Hasti Samadi",
   "cited_by": {
    "table": [
@@ -5934,14 +5966,14 @@
   ]
  },
  "bGj7c6UAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Jean Lee",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 647,
-      "since_2021": 646
+      "all": 648,
+      "since_2021": 647
      }
     },
     {
@@ -5972,11 +6004,11 @@
     },
     {
      "year": 2025,
-     "citations": 254
+     "citations": 251
     },
     {
      "year": 2026,
-     "citations": 277
+     "citations": 280
     }
    ]
   },
@@ -5995,7 +6027,7 @@
     "authors": "Y Ding, SC Han, J Lee, E Hovy",
     "publication": "Artificial Intelligence Review 59 (4), 114, 2026",
     "year": 2026,
-    "cites": 70
+    "cites": 72
    },
    {
     "title": "K-MHaS: A Multi-label Hate Speech Detection Dataset in Korean Online News Comment",
@@ -6011,7 +6043,7 @@
     "authors": "H Weld, G Huang, J Lee, T Zhang, K Wang, X Guo, S Long, J Poon, ...",
     "publication": "ACL-IJCNLP Findings, 2021",
     "year": 2021,
-    "cites": 55
+    "cites": 54
    },
    {
     "title": "StockEmotions: Discover Investor Emotions for Financial Sentiment Analysis and Multivariate Time Series",
@@ -6064,14 +6096,14 @@
   ]
  },
  "N056eT4AAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Leon Sterling",
   "cited_by": {
    "table": [
     {
      "citations": {
-      "all": 9873,
-      "since_2021": 1235
+      "all": 9875,
+      "since_2021": 1236
      }
     },
     {
@@ -6094,7 +6126,7 @@
     },
     {
      "year": 1988,
-     "citations": 149
+     "citations": 150
     },
     {
      "year": 1989,
@@ -6114,11 +6146,11 @@
     },
     {
      "year": 1993,
-     "citations": 235
+     "citations": 236
     },
     {
      "year": 1994,
-     "citations": 263
+     "citations": 262
     },
     {
      "year": 1995,
@@ -6242,11 +6274,11 @@
     },
     {
      "year": 2025,
-     "citations": 150
+     "citations": 148
     },
     {
      "year": 2026,
-     "citations": 163
+     "citations": 166
     }
    ]
   },
@@ -6257,7 +6289,7 @@
     "authors": "L Sterling, EY Shapiro",
     "publication": "MIT press, 1994",
     "year": 1994,
-    "cites": 3762
+    "cites": 3763
    },
    {
     "title": "The art of Prolog: advanced programming techniques",
@@ -6265,7 +6297,7 @@
     "authors": "L Sterling, EY Shapiro",
     "publication": "MIT press, 1994",
     "year": 1994,
-    "cites": 3732
+    "cites": 3733
    },
    {
     "title": "The art of agent-oriented modeling",
@@ -6273,7 +6305,7 @@
     "authors": "L Sterling, K Taveter",
     "publication": "MIT Press, 2009",
     "year": 2009,
-    "cites": 449
+    "cites": 450
    },
    {
     "title": "ROADMAP: extending the gaia methodology for complex open systems",
@@ -8902,7 +8934,7 @@
   ]
  },
  "mzlZXAMAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Madeleine Antonellos",
   "cited_by": {
    "table": [
@@ -9072,7 +9104,7 @@
   ]
  },
  "uBPNL1gAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Rajesh Chittor Sundaram",
   "cited_by": {
    "table": [
@@ -9152,6 +9184,14 @@
     "cites": 2
    },
    {
+    "title": "Engineering empathy: Uniquely human or AI-able?",
+    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=uBPNL1gAAAAJ&pagesize=100&citation_for_view=uBPNL1gAAAAJ:IjCSPb-OGe4C",
+    "authors": "RC Sundaram, J Elmasry",
+    "publication": "36th Australasian Association for Engineering Education Annual Conference …, 2025",
+    "year": 2025,
+    "cites": 0
+   },
+   {
     "title": "Redesigning Tutorials Web-based, Interactive Discussions of Real-Life Case Studies to Develop Project Management Skills",
     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=uBPNL1gAAAAJ&pagesize=100&citation_for_view=uBPNL1gAAAAJ:UeHWp8X0CEIC",
     "authors": "A Mendoza, CS Rajesh, B Xu, W Chow, J Kerstien",
@@ -9170,7 +9210,7 @@
   ]
  },
  "lJCKz7IAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Sophie Freeman",
   "cited_by": {
    "table": [
@@ -9284,7 +9324,7 @@
   ]
  },
  "TVzqs2YAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Tawfiq Islam",
   "cited_by": {
    "table": [
@@ -9338,11 +9378,11 @@
     },
     {
      "year": 2025,
-     "citations": 101
+     "citations": 99
     },
     {
      "year": 2026,
-     "citations": 106
+     "citations": 108
     }
    ]
   },
@@ -9550,7 +9590,7 @@
   ]
  },
  "6DTOhAEAAAAJ": {
-  "fetched_at": "2026-12-14T04:08:36+00:00",
+  "fetched_at": "2026-12-17T08:16:17+00:00",
   "name": "Philip Dart",
   "cited_by": {
    "table": [
@@ -9720,11 +9760,11 @@
     },
     {
      "year": 2025,
-     "citations": 13
+     "citations": 12
     },
     {
      "year": 2026,
-     "citations": 17
+     "citations": 18
     }
    ]
   },

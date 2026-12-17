@@ -3,10 +3,10 @@
 venues:
   - {name: "Enterprise Architecture Professional Journal", type: journal, reviewed: false}  # 32 papers (31 in the last 5 years)
   - {name: "ASCILITE Publications", label: "ASCILITE (conference proceedings)", type: conference, reviewed: false}  # 20 papers (18 in the last 5 years) · OpenAlex says journal
-  - {name: "Australasian Association for Engineering Education Annual Conference", type: conference, reviewed: false}  # 17 papers (16 in the last 5 years)
+  - {name: "Australasian Association for Engineering Education Annual Conference", type: conference, reviewed: false}  # 19 papers (18 in the last 5 years)
   - {name: "Australasian Conference on Information Systems", type: conference, reviewed: false}  # 19 papers (14 in the last 5 years)
   - {name: "Springer eBooks", type: book, reviewed: false}  # 16 papers (13 in the last 5 years)
-  - {name: "Zenodo (CERN European Organization for Nuclear Research)", type: preprint, reviewed: false}  # 10 papers (10 in the last 5 years)
+  - {name: "Zenodo (CERN European Organization for Nuclear Research)", type: preprint, reviewed: false}  # 8 papers (8 in the last 5 years)
   - {name: "Pacific Asia Conference on Information Systems", type: conference, reviewed: false}  # 11 papers (6 in the last 5 years)
   - {name: "Minerva Access (University of Melbourne)", type: preprint, reviewed: false}  # 9 papers (5 in the last 5 years)
   - {name: "International Conference on Artificial Intelligence in Education", type: conference, rank: "A", reviewed: false}  # 7 papers (5 in the last 5 years) · rank from venues.yaml
@@ -14,6 +14,7 @@ venues:
   - {name: "Pacific Journal of Technology Enhanced Learning", type: journal, reviewed: false}  # 5 papers (5 in the last 5 years)
   - {name: "Australian Conference on Computer-Human Interaction (OzCHI)", type: conference, rank: "Australasian", reviewed: false}  # 9 papers (4 in the last 5 years) · rank from ICORE2026 acronym OZCHI
   - {name: "European Journal of Engineering Education", type: journal, reviewed: false}  # 7 papers (4 in the last 5 years)
+  - {name: "Annual Conference of the Australasian Association for Engineering", type: conference, reviewed: false}  # 6 papers (3 in the last 5 years)
   - {name: "CEUR Workshop Proceedings", type: conference, reviewed: false}  # 5 papers (3 in the last 5 years)
   - {name: "SEFI Annual Conference", type: conference, reviewed: false}  # 4 papers (3 in the last 5 years)
   - {name: "ACM SIGCAS/SIGCHI Conference on Computing and Sustainable Societies (COMPASS)", type: conference, rank: "C", reviewed: false}  # 3 papers (3 in the last 5 years) · rank from ICORE2026 acronym COMPASS
@@ -49,10 +50,12 @@ venues:
   - {name: "International Journal of Medical Informatics", type: journal, rank: "A", reviewed: false}  # 2 papers (2 in the last 5 years) · rank from CORE journals (CORE2020)
   - {name: "Social Sciences & Humanities Open", type: journal, rank: "Q1", reviewed: false}  # 2 papers (2 in the last 5 years) · rank from SCImago
   - {name: "AIS Electronic Library (AISeL)", type: preprint, reviewed: false}  # 19 papers (1 in the last 5 years)
+  - {name: "Lecture notes in computer science", type: conference, reviewed: false}  # 9 papers (1 in the last 5 years)
+  - {name: "Deakin Research Online (Deakin University)", type: preprint, reviewed: false}  # 5 papers (1 in the last 5 years)
   - {name: "European Conference on Information Systems", type: conference, reviewed: false}  # 4 papers (1 in the last 5 years) · maybe ICORE: European Conference on Information Retrieval (A)
   - {name: "Hawaii International Conference on System Sciences", type: conference, reviewed: false}  # 4 papers (1 in the last 5 years)
   - {name: "International Conference on Computers in Education", type: conference, rank: "C", reviewed: false}  # 4 papers (1 in the last 5 years) · rank from ICORE title (International Conference on Computers in Education)
-  - {name: "Anais do ... Simpósio Brasileiro de Informática na Educação/Anais do Simpósio Brasileiro de Informática na Educação", type: conference, reviewed: false}  # 3 papers (1 in the last 5 years)
+  - {name: "Anais do Simpósio Brasileiro de Informática na Educação", type: conference, reviewed: false}  # 3 papers (1 in the last 5 years)
   - {name: "Proceedings of the", type: conference, reviewed: false}  # 3 papers (1 in the last 5 years)
   - {name: "ACM Transactions on Human-Robot Interaction", type: journal, reviewed: false}  # 2 papers (1 in the last 5 years)
   - {name: "Americas Conference on Information Systems", type: conference, reviewed: false}  # 2 papers (1 in the last 5 years)
@@ -144,7 +147,6 @@ venues:
   - {name: "Research Square", type: preprint, reviewed: false}  # 1 paper (1 in the last 5 years)
   - {name: "Studies in computational intelligence", type: book, reviewed: false}  # 1 paper (1 in the last 5 years)
   - {name: "Sustainability", type: journal, rank: "Q1", reviewed: false}  # 1 paper (1 in the last 5 years) · rank from SCImago
-  - {name: "The Higher Education Research and Development Society of Australasia (HERDSA", type: journal, reviewed: false}  # 1 paper (1 in the last 5 years)
   - {name: "The International journal of engineering education: Special Issue Artificial", type: journal, reviewed: false}  # 1 paper (1 in the last 5 years)
   - {name: "The Open Education Global Conference", type: conference, reviewed: false}  # 1 paper (1 in the last 5 years)
   - {name: "The Sydney eScholarship Repository (The University of Sydney)", type: preprint, reviewed: false}  # 1 paper (1 in the last 5 years)
@@ -154,19 +156,16 @@ venues:
   - {name: "arXiv (Cornell University)", type: preprint, reviewed: false}  # 1 paper (1 in the last 5 years)
   - {name: "Australasian Software Engineering Conference (ASWEC)", type: conference, reviewed: false}  # 12 papers (0 in the last 5 years)
   - {name: "Adaptive Agents and Multi-Agents Systems", type: conference, reviewed: false}  # 10 papers (0 in the last 5 years)
-  - {name: "Lecture notes in computer science", type: conference, reviewed: false}  # 8 papers (0 in the last 5 years)
   - {name: "IEEE/WIC/ACM International Conference on Intelligent Agent Technology", type: conference, reviewed: false}  # 7 papers (0 in the last 5 years)
   - {name: "The Journal of Logic Programming", type: journal, reviewed: false}  # 7 papers (0 in the last 5 years)
   - {name: "Asia-Pacific Software Engineering Conference (APSEC)", type: conference, rank: "C", reviewed: false}  # 5 papers (0 in the last 5 years) · rank from ICORE2026 acronym APSEC
   - {name: "IGI Global eBooks", type: book, reviewed: false}  # 5 papers (0 in the last 5 years)
   - {name: "The International Journal of Knowledge Culture and Change Management Annual Review", type: journal, reviewed: false}  # 5 papers (0 in the last 5 years)
   - {name: "Annual Conference for the Australasian Association for Engineering", type: conference, reviewed: false}  # 4 papers (0 in the last 5 years)
-  - {name: "Deakin Research Online (Deakin University)", type: preprint, reviewed: false}  # 4 papers (0 in the last 5 years)
   - {name: "Expert Systems with Applications", type: journal, rank: "B", reviewed: false}  # 4 papers (0 in the last 5 years) · rank from CORE journals (CORE2020)
   - {name: "Journal of Systems and Software", type: journal, rank: "A", reviewed: false}  # 4 papers (0 in the last 5 years) · rank from CORE journals (CORE2020)
   - {name: "The MIT Press eBooks", type: book, reviewed: false}  # 4 papers (0 in the last 5 years)
   - {name: "Advances in computer and electrical engineering book series", type: book, reviewed: false}  # 3 papers (0 in the last 5 years)
-  - {name: "Annual Conference of the Australasian Association for Engineering", type: conference, reviewed: false}  # 3 papers (0 in the last 5 years)
   - {name: "Birkhäuser-Verlag eBooks", type: book, reviewed: false}  # 3 papers (0 in the last 5 years)
   - {name: "Computational Intelligence", type: journal, rank: "B", reviewed: false}  # 3 papers (0 in the last 5 years) · rank from CORE journals (CORE2020)
   - {name: "IEEE International Conference on Tools with Artificial Intelligence (ICTAI)", type: conference, rank: "B", reviewed: false}  # 3 papers (0 in the last 5 years) · rank from ICORE2026 acronym ICTAI
